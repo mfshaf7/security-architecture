@@ -457,8 +457,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-28-console-delivery-status-inspection.md
-        reviewed_on: 2026-11-28
+        path: docs/reviews/components/2026-11-29-source-editor-literal-route-folders.md
+        reviewed_on: 2026-11-29
         status: current
         decision: approved
         review_areas:
@@ -852,7 +852,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-delivery-project-runtime-custody.md
+        path: docs/reviews/components/2026-11-29-source-editor-literal-route-folders.md
         reviewed_on: 2026-11-29
         status: current
         decision: approved
@@ -1102,8 +1102,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-28-console-delivery-status-inspection.md
-        reviewed_on: 2026-11-28
+        path: docs/reviews/components/2026-11-29-source-editor-literal-route-folders.md
+        reviewed_on: 2026-11-29
         status: current
         decision: approved
         review_areas:
