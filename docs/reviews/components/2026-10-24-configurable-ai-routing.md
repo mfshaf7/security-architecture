@@ -2793,3 +2793,14 @@ The [scope review](2026-11-28-console-delivery-status-inspection.md) binds these
 
 - `operator-orchestration-service@395d888b180eaff22a8be4aead764bf1bee13b44`
 - `governance-operations-console@d3bd28992b6a458cfbee99762fca54b9fba542eb`
+
+## Interim Console release through Feature #1399 — 2026-11-29
+
+The [scoped review](2026-11-29-console-interim-release.md) accepts the
+exact interim source set for the current installation policy. Project
+runtime admission remains disabled pending the Epic decision.
+
+- `platform-engineering@f8780c6093e0d2524a39b858d1205fc05c868b90`
+- `operator-orchestration-service@d72a844642032cb281e231b18e3446dfef83aa72`
+- `governance-operations-console@0cb7ea11779dee6618fda8da9939387718dc13b0`
+- `platform-engineering-tree@394408ab6ede14428367c012fab8b01658243a73`
