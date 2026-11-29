@@ -4225,6 +4225,18 @@ change_records:
   workstreams:
   - WS-003
 - repo: operator-orchestration-service
+  path: docs/records/change-records/2026-11-29-delivery-workflow-follow-up.md
+  date: '2026-11-29'
+  short_title: 2026-11-29-delivery-workflow-follow-up
+  review_areas:
+  - identity
+  - delivery
+  - runtime
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
+- repo: operator-orchestration-service
   path: docs/records/change-records/2026-11-29-project-runtime-settings-management.md
   date: '2026-11-29'
   short_title: 2026-11-29-project-runtime-settings-management

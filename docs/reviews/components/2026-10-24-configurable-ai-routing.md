@@ -2804,3 +2804,12 @@ runtime admission remains disabled pending the Epic decision.
 - `operator-orchestration-service@d72a844642032cb281e231b18e3446dfef83aa72`
 - `governance-operations-console@0cb7ea11779dee6618fda8da9939387718dc13b0`
 - `platform-engineering-tree@394408ab6ede14428367c012fab8b01658243a73`
+
+## Console Delivery workflow maintenance — 2026-11-29
+
+The [scope review](2026-11-29-console-delivery-workflow-maintenance.md)
+accepts this pair with the existing Platform policy and the current Epic
+#1384 admission decisions.
+
+- `operator-orchestration-service@0d841e0c423028fcd3e6c56019b90ce874f83f24`
+- `governance-operations-console@8013df2a1ffff0d0cbb3758af51d500936ad8dff`
