@@ -14,8 +14,8 @@ the working Console and its Delivery records remain outside the scope.
 - Installation `instance:delivery-work-session-recovery-b7e55a7a129d`
 - Branch `feature/disposable-work-session-recovery`
 - Expiry `2026-11-30T01:23:40Z`
-- Platform candidate `6bf6035f83d3e8fa1aa0f5c93f754dd33cd395f5`
-- Platform tree `8f05f5fbdb93958bc665d72c936c0b3e09418a81`
+- Platform candidate `1e69961caff33c5d585b2529abf33de23fbcd687`
+- Platform tree `65d996e2ef8d662666c20d12573d2d33c3a9d3a5`
 - Workspace Governance revision `c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
 - Reviewed scope digest `sha256:7cf3a6eed18b2f0574616b779f8c3153975f552bf5e0e09f25196e9a48728f6b`
 
@@ -45,3 +45,7 @@ branch, owner review controls and active installation before source access.
 Approved for the exact expiring scope in the [companion decision](2026-11-30-disposable-work-session-recovery.yaml).
 Revoke the exact temporary source credential after Start and verify the owner
 receipt. This acceptance grants authority only in the named disposable run.
+
+The managed checkout had passed a source snapshot where the shared reader expects
+its repository binding. The existing clone, fetch, scope and revocation cases now
+pass with the corrected call. The disposable permissions and expiry are unchanged.
