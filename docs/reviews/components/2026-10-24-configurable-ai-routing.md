@@ -2813,3 +2813,23 @@ accepts this pair with the existing Platform policy and the current Epic
 
 - `operator-orchestration-service@0d841e0c423028fcd3e6c56019b90ce874f83f24`
 - `governance-operations-console@8013df2a1ffff0d0cbb3758af51d500936ad8dff`
+
+## Work Session result recovery maintenance
+
+- `platform-engineering@54b14c070fba2252ed50d92bd2de4a983745d12c` ([#400](https://github.com/mfshaf7/platform-engineering/pull/400))
+- `operator-orchestration-service@07351aa29f5518446d87d4d8803ddf74e8cfeb18` ([#449](https://github.com/mfshaf7/operator-orchestration-service/pull/449))
+- `governance-operations-console@40126f5274faa26d2f8433ac4c2d47a565fbd75c` ([#210](https://github.com/mfshaf7/governance-operations-console/pull/210))
+- `platform-engineering-tree@108c07f6809752195401468d485b02cedd666a7b`
+
+These scoped revisions include the Work Session recording, original command
+readback, source access eligibility and final evidence retention repairs.
+Platform also passes the admitted repository binding to its existing
+checkout reader. Its reduced permissions and revocation policy are unchanged.
+Feature #1403 project-instance controls remain outside this activation.
+
+The disposable runtime retained the original accepted Start and its recorded
+failure, then completed Continue on the same Work Session. The Console read
+the original Continue command result after its HTTP 202 acknowledgement.
+Platform confirmed revocation of the exact sandbox source permission. This
+proof used an admitted disposable OpenProject project and the real sandbox
+GitHub installation, with no production Delivery writes.
