@@ -852,7 +852,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-console-delivery-workflow-maintenance.md
+        path: docs/reviews/components/2026-11-29-broker-project-instance-controls.md
         reviewed_on: 2026-11-29
         status: current
         decision: approved
@@ -863,6 +863,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - project-runtime-selected-logs-and-confirmed-reset
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - native-principal-identity-and-readonly-refinement-inspection
           - refinement-advisor-planning-context-and-governed-field-values
@@ -925,6 +926,12 @@ review_inventory:
           - ai-security-and-governance
           - openproject-delivery-adapter-and-api
         owner_artifacts:
+          - repo: operator-orchestration-service
+            path: src/project-runtime/management.js
+          - repo: operator-orchestration-service
+            path: docs/records/change-records/2026-11-29-broker-project-instance-controls.md
+          - repo: platform-engineering
+            path: products/governance-operations-console/scripts/console_project_runtime_operations.py
           - repo: operator-orchestration-service
             path: src/openproject-principal-identity.js
           - repo: operator-orchestration-service
