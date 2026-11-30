@@ -1109,8 +1109,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-console-delivery-workflow-maintenance.md
-        reviewed_on: 2026-11-29
+        path: docs/reviews/products/2026-11-30-shared-project-runtime-isolation-assurance.md
+        reviewed_on: 2026-11-30
         status: current
         decision: approved
         review_areas:
