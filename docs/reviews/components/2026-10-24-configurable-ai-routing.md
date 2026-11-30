@@ -2844,3 +2844,21 @@ confirmed valid access after 27.380 seconds, and the isolated browser
 regression reached Start after a response beyond the former deadline.
 The accepted issuer, other source revisions and runtime capabilities
 retain their previous scope.
+
+## Work Session follow-up editor state
+
+- `operator-orchestration-service@5d7472bbafd9590ec45822d8be4ec82f18b9b11d` ([PR #451](https://github.com/mfshaf7/operator-orchestration-service/pull/451))
+
+The host source executor uses the same protected Work Session record directory
+as the Broker. That record identifies the latest authorized commit on the
+existing managed branch. The maintenance revision descends directly from the
+previously accepted Broker source and contains the launcher binding, its
+regression checks and its change record. The existing socket credentials,
+source approval, repository scope and source verification remain in force.
+
+With isolated Git and state, the previous launcher rejected the retained clean
+commit. The corrected launcher reopened that exact revision and file through
+the authenticated source socket. It continued to reject a dirty worktree and
+an unrecorded commit. The live check is to reopen the original authorized
+Work Session and match the file readback to Git. Feature #1403 remains outside
+this acceptance.
