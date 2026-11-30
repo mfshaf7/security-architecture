@@ -2833,3 +2833,14 @@ the original Continue command result after its HTTP 202 acknowledgement.
 Platform confirmed revocation of the exact sandbox source permission. This
 proof used an admitted disposable OpenProject project and the real sandbox
 GitHub installation, with no production Delivery writes.
+
+## Repository access verification wait
+
+- `governance-operations-console@7c27ed868c96c25c1099e60e83287d2cfd70a85d` ([PR #211](https://github.com/mfshaf7/governance-operations-console/pull/211))
+
+The browser waits for the existing owner scope check within the normal
+source authorization request budget. The real unchanged owner check
+confirmed valid access after 27.380 seconds, and the isolated browser
+regression reached Start after a response beyond the former deadline.
+The accepted issuer, other source revisions and runtime capabilities
+retain their previous scope.
