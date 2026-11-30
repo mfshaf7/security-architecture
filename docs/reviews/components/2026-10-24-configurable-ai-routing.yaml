@@ -12,7 +12,7 @@ review_ref: docs/reviews/components/2026-10-24-configurable-ai-routing.md
 reviewed_revisions:
   context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
   governance-operations-console: 033085522e963d35b4becdfae1892b9161c71899
-  operator-orchestration-service: cbc89d4fb5bc8ea53534fed7fb8a8373d96a3eb4
+  operator-orchestration-service: 11f911c5aabdc48ee58ea1b54ef9d7c9bed1f064
   platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
   workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
   workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f

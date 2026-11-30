@@ -4307,6 +4307,17 @@ change_records:
   workstreams:
   - WS-007
 - repo: operator-orchestration-service
+  path: docs/records/change-records/2026-11-30-prototype-project-runtime-source-handoff.md
+  date: '2026-11-30'
+  short_title: 2026-11-30-prototype-project-runtime-source-handoff
+  review_areas:
+  - delivery
+  - runtime
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
+- repo: operator-orchestration-service
   path: docs/records/change-records/2026-11-30-source-editor-follow-up-state.md
   date: '2026-11-30'
   short_title: 2026-11-30-source-editor-follow-up-state

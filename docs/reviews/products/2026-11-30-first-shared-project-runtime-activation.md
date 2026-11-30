@@ -74,3 +74,25 @@ operator-approved isolated admission and identical configuration digest.
 The other source pins, private directory custody, project allowlist, and
 runtime isolation remain as reviewed above. The live check reads the exact
 original command before retrying and records its result, Stop and Resume.
+
+## Prototype Run facade repair
+
+The active executor binding was verified after the first repair. The same
+original Run still returned no acknowledgement because the composed Prototype
+facade did not expose the existing capture and lease operations. The retained
+draft, setup and project scope were preserved.
+
+Gary [Broker PR #453](https://github.com/mfshaf7/operator-orchestration-service/pull/453)
+forwards those operations through the current accountable operator binding.
+Gary head `df78f7df358f4bd6f44d5c9ee55d9e09d291bc57` and merged
+`operator-orchestration-service@11f911c5aabdc48ee58ea1b54ef9d7c9bed1f064` have the same reviewed tree.
+The normal authenticated Run reproduced the failure and then returned 202.
+The isolated real Platform rehearsal served the unchanged index and exact
+saved file after one capture and dispatch. It reconciled the same operation
+and removed its disposable namespace. Rehearsal SHA-256 `bce24fe23120f877251f88b15d150d967e0452dcd459e951ff4585ce0d3273a9`.
+
+The existing operator publication decision covers the same isolated source
+request, private configuration and data budget. The corrected Broker pin is
+accepted for this scope. Capture and dispatch still use the existing source
+lease. Live saved-source Run, Stop, Resume and final disposition remain
+required before closeout.
