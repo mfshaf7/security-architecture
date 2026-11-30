@@ -1,4 +1,41 @@
+---
+project_runtime_activation:
+  status: accepted
+  gate_id: gate:1384-publication-checkpoint
+  reviewed_revisions:
+    context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
+    governance-operations-console: 033085522e963d35b4becdfae1892b9161c71899
+    operator-orchestration-service: ef98d869fc8be2af9a510040c677ded504f9f3d5
+    platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
+    workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
+    workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
+    workspace-prototype-studio: cc17fe59c1bb01a304c8c1af3f8ef7d585871f1d
+  reviewed_platform_tree: 97514310706163b3483ea7df5bb9051c250be955
+  configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
+---
+
 # Configurable AI routing security review
+
+## First local project runtime source acceptance
+
+The [bounded pilot review](../products/2026-11-30-first-shared-project-runtime-activation.md) covers the first
+local Dev Integration scope for the isolated LittleList copy. The exact
+configuration and source bind the same project and saved-source request in
+Broker and Platform. Operator publication approval and live operating
+evidence are separate.
+
+- `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
+- `governance-operations-console@033085522e963d35b4becdfae1892b9161c71899`
+- `operator-orchestration-service@ef98d869fc8be2af9a510040c677ded504f9f3d5`
+- `platform-engineering@ec62454e3b91744ceb06b05a1bea1d484778ed2d`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@cc17fe59c1bb01a304c8c1af3f8ef7d585871f1d`
+- `platform-engineering-tree@97514310706163b3483ea7df5bb9051c250be955`
+
+Existing architecture `wgcf://artifacts/delivery-art/sha256/7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6`,
+digest `sha256:7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6`. Retain the existing
+durable orchestration, identity and provider boundaries.
 
 ## Current brief and advisor transport acceptance — 2026-11-18
 
