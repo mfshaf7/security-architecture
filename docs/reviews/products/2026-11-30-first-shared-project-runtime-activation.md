@@ -51,3 +51,26 @@ After activation, verify saved-draft Run, browser readback, Stop and Resume
 in the Console. Compare the original operation, saved revision, browser
 data and isolated runtime state with the owners. Stop the pilot after the
 proof. Require evidence of parity and preservation before retiring old paths.
+
+## Saved-source launcher repair
+
+The original live saved-draft command was absent from Platform command history.
+The source executor could not capture the draft because its launcher omitted
+the owner-approved snapshot directory. The already-saved source and setup
+remained available.
+
+Gary [Broker PR #452](https://github.com/mfshaf7/operator-orchestration-service/pull/452)
+corrects only the launcher handoff. The GitHub review binds Gary head
+`7d4a5db491d5bf999a8229925552960c394a39e8` to merged revision
+`operator-orchestration-service@cbc89d4fb5bc8ea53534fed7fb8a8373d96a3eb4` with the same reviewed tree.
+The launcher derives the private snapshot directory from the verified Platform
+policy and denies ambient overrides in the composed path. The connected
+rehearsal captured the six reviewed application files and exact saved draft
+file using the candidate launcher and verified them at the Platform boundary.
+Rehearsal SHA-256 `09bcd147ec63d2b3c36b0d77e58dc908770eccac3f59dccf6da9152dae2ec81c`.
+
+This decision accepts the repaired Broker revision within the existing
+operator-approved isolated admission and identical configuration digest.
+The other source pins, private directory custody, project allowlist, and
+runtime isolation remain as reviewed above. The live check reads the exact
+original command before retrying and records its result, Stop and Resume.
