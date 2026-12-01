@@ -96,3 +96,21 @@ request, private configuration and data budget. The corrected Broker pin is
 accepted for this scope. Capture and dispatch still use the existing source
 lease. Live saved-source Run, Stop, Resume and final disposition remain
 required before closeout.
+
+## December maintenance source acceptance
+
+The three reviewed source deltas preserve the existing isolated Prototype
+runtime admission and exact private configuration digest. The connected
+rehearsal verified PI Planning, the exact saved Studio revision, Delivery
+Run, Stop and Resume, and recovery of an independently approved GitHub
+commit after a Technical Plan update. The sandbox access was revoked and
+the temporary branch and runtime were retired.
+
+- `operator-orchestration-service@ea62bc7eccfe7fd4badc94fcc53bc1dca84be908` with reviewed head `cf4f5a9f897dbb76baef29436f3f6b8c041e236d`. [Agent Gary PR](https://github.com/mfshaf7/operator-orchestration-service/pull/454)
+- `governance-operations-console@9e68ec129f720b165374c34c84a8cff5acd3111f` with reviewed head `e46ebedf7b0323f45523c77887142f6fc523dcd7`. [Agent Gary PR](https://github.com/mfshaf7/governance-operations-console/pull/213)
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557` with reviewed head `66ba955ea7b6d72fa8deb1b80d7734e9d4be2e96`. [Agent Gary PR](https://github.com/mfshaf7/workspace-prototype-studio/pull/48)
+
+Platform, Workspace Governance, Control Fabric and Context Governance
+Gateway retain their accepted revisions. Keep the existing project scope,
+source-bound checks, capability policy and rollback procedure. Verify the
+composed live readback after coordinated activation.
