@@ -1,0 +1,6 @@
+schema_version: 1
+gate_id: gate:ai-routing-composed-security
+status: accepted
+platform_tree: 65d996e2ef8d662666c20d12573d2d33c3a9d3a5
+workspace_governance_revision: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
+source_rehearsal_digest: sha256:521941068138c32e48925e2fb08453bd111fa9d8a8e78be0265c7176bb2048c8
