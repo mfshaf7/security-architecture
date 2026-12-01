@@ -4,12 +4,12 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: 033085522e963d35b4becdfae1892b9161c71899
-    operator-orchestration-service: 11f911c5aabdc48ee58ea1b54ef9d7c9bed1f064
+    governance-operations-console: 9e68ec129f720b165374c34c84a8cff5acd3111f
+    operator-orchestration-service: ea62bc7eccfe7fd4badc94fcc53bc1dca84be908
     platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
-    workspace-prototype-studio: cc17fe59c1bb01a304c8c1af3f8ef7d585871f1d
+    workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
   reviewed_platform_tree: 97514310706163b3483ea7df5bb9051c250be955
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
@@ -25,12 +25,12 @@ Broker and Platform. Operator publication approval and live operating
 evidence are separate.
 
 - `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
-- `governance-operations-console@033085522e963d35b4becdfae1892b9161c71899`
-- `operator-orchestration-service@11f911c5aabdc48ee58ea1b54ef9d7c9bed1f064`
+- `governance-operations-console@9e68ec129f720b165374c34c84a8cff5acd3111f`
+- `operator-orchestration-service@ea62bc7eccfe7fd4badc94fcc53bc1dca84be908`
 - `platform-engineering@ec62454e3b91744ceb06b05a1bea1d484778ed2d`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
-- `workspace-prototype-studio@cc17fe59c1bb01a304c8c1af3f8ef7d585871f1d`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@97514310706163b3483ea7df5bb9051c250be955`
 
 Existing architecture `wgcf://artifacts/delivery-art/sha256/7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6`,
