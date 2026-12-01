@@ -43,8 +43,16 @@ assessment_inventory:
   platform-disposition-2026-10:
     scope: platform
     path: docs/assessments/platform/2026-10-disposition.md
-    status: published
+    status: superseded
     reviewed_on: '2026-10-31'
     review_due_on: '2026-11-30'
+    reviewers:
+    - mfshaf7
+  platform-disposition-2026-12:
+    scope: platform
+    path: docs/assessments/platform/2026-12-disposition.md
+    status: published
+    reviewed_on: '2026-12-01'
+    review_due_on: '2026-12-31'
     reviewers:
     - mfshaf7
