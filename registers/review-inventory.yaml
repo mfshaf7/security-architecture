@@ -457,8 +457,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-console-delivery-workflow-maintenance.md
-        reviewed_on: 2026-11-29
+        path: docs/reviews/components/2026-12-06-console-shared-interface-composed.md
+        reviewed_on: 2026-12-06
         status: current
         decision: approved
         review_areas:
@@ -468,6 +468,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-shared-interface-and-owner-outcome-presentation
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - reviewed-work-prerequisites-and-safe-technical-plan-errors
           - native-principal-identity-and-readonly-refinement-inspection
