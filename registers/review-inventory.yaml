@@ -457,7 +457,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-07-console-proposal-composed.md
+        path: docs/reviews/components/2026-12-07-console-proposal-refinements-composed.md
         reviewed_on: 2026-12-07
         status: current
         decision: approved
@@ -468,6 +468,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - proposal-confirmation-and-scoped-repository-readback
           - proposal-interruption-recovery-and-owner-handoff
           - console-shared-interface-and-owner-outcome-presentation
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review

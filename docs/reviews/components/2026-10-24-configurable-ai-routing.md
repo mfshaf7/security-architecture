@@ -4,7 +4,7 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: 6f0b124910e972f5ff5f2147fbbc3e9022581a54
+    governance-operations-console: 85ef1dc55d5c12963ded8a08d0bc7258d29d3651
     operator-orchestration-service: ea62bc7eccfe7fd4badc94fcc53bc1dca84be908
     platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
@@ -25,7 +25,7 @@ Broker and Platform. Operator publication approval and live operating
 evidence are separate.
 
 - `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
-- `governance-operations-console@6f0b124910e972f5ff5f2147fbbc3e9022581a54`
+- `governance-operations-console@85ef1dc55d5c12963ded8a08d0bc7258d29d3651`
 - `operator-orchestration-service@ea62bc7eccfe7fd4badc94fcc53bc1dca84be908`
 - `platform-engineering@ec62454e3b91744ceb06b05a1bea1d484778ed2d`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
@@ -2912,3 +2912,9 @@ live readback qualify this exact accepted revision.
 The [7 December composed review](2026-12-07-console-proposal-composed.md) accepts the exact
 `governance-operations-console@6f0b124910e972f5ff5f2147fbbc3e9022581a54` maintenance revision. Platform
 activation and the live Console exercise establish operating evidence.
+
+## Proposal confirmations and register footer
+
+The [Proposal refinements review](2026-12-07-console-proposal-refinements-composed.md) accepts the exact
+`governance-operations-console@85ef1dc55d5c12963ded8a08d0bc7258d29d3651` maintenance revision.
+Platform activation and live Console readback establish operating evidence.
