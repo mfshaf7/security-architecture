@@ -457,8 +457,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-07-console-proposal-refinements-composed.md
-        reviewed_on: 2026-12-07
+        path: docs/reviews/components/2026-12-09-proposal-source-home-composed.md
+        reviewed_on: 2026-12-09
         status: current
         decision: approved
         review_areas:
@@ -468,6 +468,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - proposal-recorded-source-home-and-handoff
           - proposal-confirmation-and-scoped-repository-readback
           - proposal-interruption-recovery-and-owner-handoff
           - console-shared-interface-and-owner-outcome-presentation
@@ -855,8 +856,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-broker-project-instance-controls.md
-        reviewed_on: 2026-11-29
+        path: docs/reviews/components/2026-12-09-proposal-source-home-composed.md
+        reviewed_on: 2026-12-09
         status: current
         decision: approved
         review_areas:
@@ -866,6 +867,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - proposal-recorded-source-home-and-handoff
           - project-runtime-selected-logs-and-confirmed-reset
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - native-principal-identity-and-readonly-refinement-inspection
