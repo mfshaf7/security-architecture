@@ -4,8 +4,8 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: 85ef1dc55d5c12963ded8a08d0bc7258d29d3651
-    operator-orchestration-service: ea62bc7eccfe7fd4badc94fcc53bc1dca84be908
+    governance-operations-console: 83ed55c3473cf01a9671bdb90e0c83b3ed3f9720
+    operator-orchestration-service: efb565661bba10ce8eb91fa3a1fa6ff518b983ff
     platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
@@ -25,8 +25,8 @@ Broker and Platform. Operator publication approval and live operating
 evidence are separate.
 
 - `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
-- `governance-operations-console@85ef1dc55d5c12963ded8a08d0bc7258d29d3651`
-- `operator-orchestration-service@ea62bc7eccfe7fd4badc94fcc53bc1dca84be908`
+- `governance-operations-console@83ed55c3473cf01a9671bdb90e0c83b3ed3f9720`
+- `operator-orchestration-service@efb565661bba10ce8eb91fa3a1fa6ff518b983ff`
 - `platform-engineering@ec62454e3b91744ceb06b05a1bea1d484778ed2d`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
@@ -2918,3 +2918,10 @@ activation and the live Console exercise establish operating evidence.
 The [Proposal refinements review](2026-12-07-console-proposal-refinements-composed.md) accepts the exact
 `governance-operations-console@85ef1dc55d5c12963ded8a08d0bc7258d29d3651` maintenance revision.
 Platform activation and live Console readback establish operating evidence.
+
+## Proposal source-home enforcement
+
+The [Proposal composed review](2026-12-09-proposal-source-home-composed.md) accepts
+the exact Broker and Console revisions for the recorded Proposal route,
+current preview examples, and updated documentation. Platform activation and
+authenticated Proposal readback provide operating evidence.
