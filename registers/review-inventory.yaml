@@ -457,7 +457,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-09-proposal-source-home-composed.md
+        path: docs/reviews/components/2026-12-09-repositories-owner-readback-composed.md
         reviewed_on: 2026-12-09
         status: current
         decision: approved
@@ -468,6 +468,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repositories-owner-readback-and-private-attachment
           - proposal-recorded-source-home-and-handoff
           - proposal-confirmation-and-scoped-repository-readback
           - proposal-interruption-recovery-and-owner-handoff
@@ -856,7 +857,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-09-proposal-source-home-composed.md
+        path: docs/reviews/components/2026-12-09-repositories-owner-readback-composed.md
         reviewed_on: 2026-12-09
         status: current
         decision: approved
@@ -867,6 +868,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repositories-owner-readback-and-private-attachment
           - proposal-recorded-source-home-and-handoff
           - project-runtime-selected-logs-and-confirmed-reset
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
