@@ -4,8 +4,8 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: 83ed55c3473cf01a9671bdb90e0c83b3ed3f9720
-    operator-orchestration-service: efb565661bba10ce8eb91fa3a1fa6ff518b983ff
+    governance-operations-console: f92614052f583ff679348286a9a7674829f61413
+    operator-orchestration-service: d1b93f6ff121c3711a3e7f8ae9c9cadbb8194f4b
     platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
@@ -25,8 +25,8 @@ Broker and Platform. Operator publication approval and live operating
 evidence are separate.
 
 - `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
-- `governance-operations-console@83ed55c3473cf01a9671bdb90e0c83b3ed3f9720`
-- `operator-orchestration-service@efb565661bba10ce8eb91fa3a1fa6ff518b983ff`
+- `governance-operations-console@f92614052f583ff679348286a9a7674829f61413`
+- `operator-orchestration-service@d1b93f6ff121c3711a3e7f8ae9c9cadbb8194f4b`
 - `platform-engineering@ec62454e3b91744ceb06b05a1bea1d484778ed2d`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
@@ -2925,3 +2925,10 @@ The [Proposal composed review](2026-12-09-proposal-source-home-composed.md) acce
 the exact Broker and Console revisions for the recorded Proposal route,
 current preview examples, and updated documentation. Platform activation and
 authenticated Proposal readback provide operating evidence.
+
+## Repositories walkthrough and exact owner readback
+
+The [Repositories composed review](2026-12-09-repositories-owner-readback-composed.md) accepts the exact
+Broker and Console revisions for private attachment-note recovery and owner
+readiness. Platform activation and authenticated Console readback provide
+operating evidence.
