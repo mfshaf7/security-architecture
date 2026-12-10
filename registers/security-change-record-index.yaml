@@ -4397,6 +4397,18 @@ change_records:
   risks: []
   workstreams:
   - WS-007
+- repo: operator-orchestration-service
+  path: docs/records/change-records/2026-12-11-model-operations-history-and-routing.md
+  date: '2026-12-11'
+  short_title: 2026-12-11-model-operations-history-and-routing
+  review_areas:
+  - runtime
+  - delivery
+  - ai
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
 - repo: platform-engineering
   path: docs/records/change-records/2026-04-17-stage-bridge-audit-path-drift.md
   date: '2026-04-17'
@@ -5303,6 +5315,18 @@ change_records:
   risks: []
   workstreams:
   - WS-003
+- repo: platform-engineering
+  path: docs/records/change-records/2026-12-11-model-operations-effective-route-readback.md
+  date: '2026-12-11'
+  short_title: 2026-12-11-model-operations-effective-route-readback
+  review_areas:
+  - runtime
+  - delivery
+  - ai
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
 - repo: workspace-governance-control-fabric
   path: docs/records/change-records/2026-10-03-delivery-art-architecture-v5-activation.md
   date: '2026-10-03'
