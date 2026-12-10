@@ -83,6 +83,17 @@ def parse_yaml_front_matter(path: Path) -> dict:
     return yaml.safe_load(parts[0][4:]) or {}
 
 
+def validate_console_project_runtime_acceptance(repo_root: Path, errors: list[str]) -> None:
+    review = repo_root / "docs/reviews/components/2026-10-24-configurable-ai-routing.md"
+    composed = load_yaml(review.with_suffix(".yaml"))
+    project_runtime = parse_yaml_front_matter(review).get("project_runtime_activation", {})
+    if project_runtime.get("status") == "accepted" and (
+        project_runtime.get("reviewed_revisions") != composed.get("reviewed_revisions")
+        or project_runtime.get("reviewed_platform_tree") != composed.get("reviewed_trees", {}).get("platform-engineering")
+    ):
+        errors.append("Console Project Runtime acceptance must bind the same reviewed sources and Platform tree as the composed decision.")
+
+
 def validate_generated_views(repo_root: Path, errors: list[str]) -> None:
     for path, expected in generated_views(repo_root).items():
         if not path.exists():
@@ -154,6 +165,7 @@ def validate(repo_root: Path, workspace_root: Path) -> list[str]:
     errors: list[str] = []
     today = date.today()
 
+    validate_console_project_runtime_acceptance(repo_root, errors)
     review_inventory = load_yaml(repo_root / "registers" / "review-inventory.yaml")
     assessment_inventory = load_yaml(repo_root / "registers" / "assessment-inventory.yaml")
     remediation_inventory = load_yaml(repo_root / "registers" / "remediation-inventory.yaml")

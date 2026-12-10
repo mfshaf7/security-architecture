@@ -4,13 +4,13 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: f92614052f583ff679348286a9a7674829f61413
-    operator-orchestration-service: d1b93f6ff121c3711a3e7f8ae9c9cadbb8194f4b
-    platform-engineering: ec62454e3b91744ceb06b05a1bea1d484778ed2d
+    governance-operations-console: 9b6946557a9b46383f4cc3ed20c7d34317df881c
+    operator-orchestration-service: 710c14d95aa1f4b88726506df06fcb1d41c9e558
+    platform-engineering: 0a670d4804d7516e230688bb2d9c4be6c37738f1
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 97514310706163b3483ea7df5bb9051c250be955
+  reviewed_platform_tree: 6388522fd3f53426bcfaa80bcd7c4abf581ebe91
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 

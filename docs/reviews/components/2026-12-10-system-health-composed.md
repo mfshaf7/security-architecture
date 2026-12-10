@@ -51,4 +51,6 @@ describes its implementation boundary.
 
 Approved for these exact revisions in the
 [accepted composition](2026-10-24-configurable-ai-routing.md).
+The existing Project Runtime acceptance binds the same source set and
+retains its private configuration digest and reviewed admissions.
 Authenticated live readback after Platform activation provides operating evidence.
