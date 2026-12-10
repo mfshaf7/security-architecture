@@ -2932,3 +2932,16 @@ The [Repositories composed review](2026-12-09-repositories-owner-readback-compos
 Broker and Console revisions for private attachment-note recovery and owner
 readiness. Platform activation and authenticated Console readback provide
 operating evidence.
+
+## System Health troubleshooting and register readback
+
+The [System Health composed review](2026-12-10-system-health-composed.md) accepts these exact
+revisions and the Platform tree for the connected read-only advisor,
+register totals and the Repositories completion readback.
+
+- `governance-operations-console@9b6946557a9b46383f4cc3ed20c7d34317df881c`
+- `operator-orchestration-service@710c14d95aa1f4b88726506df06fcb1d41c9e558`
+- `platform-engineering@0a670d4804d7516e230688bb2d9c4be6c37738f1`
+- `platform-engineering-tree@6388522fd3f53426bcfaa80bcd7c4abf581ebe91`
+
+Platform activation and authenticated Console readback provide operating evidence.
