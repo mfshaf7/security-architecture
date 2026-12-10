@@ -11,8 +11,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-29-console-interim-release.md
-        reviewed_on: 2026-11-29
+        path: docs/reviews/components/2026-12-10-system-health-composed.md
+        reviewed_on: 2026-12-10
         status: current
         decision: approved
         review_areas:
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - system-health-bounded-advisor-and-register-readback
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - console-stage-2-project-runtime-source-review
           - temporal-startup-frontend-address
@@ -457,8 +458,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-09-repositories-owner-readback-composed.md
-        reviewed_on: 2026-12-09
+        path: docs/reviews/components/2026-12-10-system-health-composed.md
+        reviewed_on: 2026-12-10
         status: current
         decision: approved
         review_areas:
@@ -468,6 +469,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - system-health-bounded-advisor-and-register-readback
           - repositories-owner-readback-and-private-attachment
           - proposal-recorded-source-home-and-handoff
           - proposal-confirmation-and-scoped-repository-readback
@@ -857,8 +859,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-09-repositories-owner-readback-composed.md
-        reviewed_on: 2026-12-09
+        path: docs/reviews/components/2026-12-10-system-health-composed.md
+        reviewed_on: 2026-12-10
         status: current
         decision: approved
         review_areas:
@@ -868,6 +870,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - system-health-bounded-advisor-and-register-readback
           - repositories-owner-readback-and-private-attachment
           - proposal-recorded-source-home-and-handoff
           - project-runtime-selected-logs-and-confirmed-reset
@@ -1719,8 +1722,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-06-model-profile-lifecycle.md
-        reviewed_on: 2026-11-06
+        path: docs/reviews/components/2026-12-10-system-health-composed.md
+        reviewed_on: 2026-12-10
         status: current
         decision: approved
         review_areas:
@@ -1730,6 +1733,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - system-health-bounded-advisor-and-register-readback
           - model-profile-native-lifecycle-source-and-policy-admission
           - registered-workflow-model-profile-request-preparation
           - connected-personal-and-organization-repository-routing
