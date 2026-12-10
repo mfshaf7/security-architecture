@@ -92,6 +92,19 @@ def validate_console_project_runtime_acceptance(repo_root: Path, errors: list[st
         or project_runtime.get("reviewed_platform_tree") != composed.get("reviewed_trees", {}).get("platform-engineering")
     ):
         errors.append("Console Project Runtime acceptance must bind the same reviewed sources and Platform tree as the composed decision.")
+    if composed.get("status") == "accepted":
+        architecture = composed.get("architecture") or {}
+        revisions = composed.get("reviewed_revisions") or {}
+        platform_tree = (composed.get("reviewed_trees") or {}).get("platform-engineering")
+        required_refs = [
+            architecture.get("uri"),
+            architecture.get("digest"),
+            *(f"{repo}@{revision}" for repo, revision in revisions.items()),
+            f"platform-engineering-tree@{platform_tree}" if platform_tree else None,
+        ]
+        review_text = review.read_text()
+        if not revisions or any(not reference or reference not in review_text for reference in required_refs):
+            errors.append("Console composed Security review must include its exact architecture and source references.")
 
 
 def validate_generated_views(repo_root: Path, errors: list[str]) -> None:

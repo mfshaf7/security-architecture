@@ -2951,3 +2951,17 @@ Platform activation and authenticated Console readback provide operating evidenc
 The [composed Model Operations review](2026-12-11-model-operations-composed.md) accepts the exact
 Broker, Platform and Console sources and the matching Project
 Runtime binding. Authenticated live readback provides operating evidence.
+
+The complete source set for this acceptance is bound to the reviewed
+architecture references:
+
+- `wgcf://artifacts/delivery-art/sha256/7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6`
+- `sha256:7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6`
+- `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
+- `governance-operations-console@6144e7ebd7c94eb86c763407bb08e7cb500fb156`
+- `operator-orchestration-service@6c89dac59aa77209720f221fe0e4d43f52696cce`
+- `platform-engineering@e1195cfc13cefc238f6c2fc13b6b7d44d7f14991`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@a81d0edd483dc4ed0d647f4d24990b440b17c17b`
