@@ -4,13 +4,13 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946
-    governance-operations-console: 6144e7ebd7c94eb86c763407bb08e7cb500fb156
-    operator-orchestration-service: 6c89dac59aa77209720f221fe0e4d43f52696cce
-    platform-engineering: e1195cfc13cefc238f6c2fc13b6b7d44d7f14991
+    governance-operations-console: 4b3c3779581d6719a1f408a57bbc589d25dde49a
+    operator-orchestration-service: da6c4ae75bb1b7af106f4a036aeddc79192f7ef4
+    platform-engineering: 974fddf96749166efdc6df29912c9d3644a3c296
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: a81d0edd483dc4ed0d647f4d24990b440b17c17b
+  reviewed_platform_tree: 64de7bb9d05f9aead1a2a19cba675c56c1d40eeb
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -2965,3 +2965,16 @@ architecture references:
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@a81d0edd483dc4ed0d647f4d24990b440b17c17b`
+
+## Delivery PI board and carryover publication
+
+The [composed Delivery review](2026-12-11-delivery-pi-board-composed.md) accepts the exact sources and preserves the recorded Project Runtime setup.
+
+- `context-governance-gateway@fbe68c1bed5d7198f330bfa2e4638bbd1e4ea946`
+- `governance-operations-console@4b3c3779581d6719a1f408a57bbc589d25dde49a`
+- `operator-orchestration-service@da6c4ae75bb1b7af106f4a036aeddc79192f7ef4`
+- `platform-engineering@974fddf96749166efdc6df29912c9d3644a3c296`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@64de7bb9d05f9aead1a2a19cba675c56c1d40eeb`
