@@ -11,7 +11,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-11-model-operations-composed.md
+        path: docs/reviews/components/2026-12-11-delivery-pi-board-composed.md
         reviewed_on: 2026-12-11
         status: current
         decision: approved
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
           - system-health-bounded-advisor-and-register-readback
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
@@ -459,7 +460,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-11-model-operations-composed.md
+        path: docs/reviews/components/2026-12-11-delivery-pi-board-composed.md
         reviewed_on: 2026-12-11
         status: current
         decision: approved
@@ -470,6 +471,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
           - system-health-bounded-advisor-and-register-readback
           - repositories-owner-readback-and-private-attachment
@@ -861,7 +863,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-11-model-operations-composed.md
+        path: docs/reviews/components/2026-12-11-delivery-pi-board-composed.md
         reviewed_on: 2026-12-11
         status: current
         decision: approved
@@ -872,6 +874,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
           - system-health-bounded-advisor-and-register-readback
           - repositories-owner-readback-and-private-attachment
