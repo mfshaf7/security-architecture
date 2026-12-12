@@ -1442,32 +1442,6 @@ review_inventory:
           - repo: platform-engineering
             path: products/openproject/catalog-control/openproject_delivery_catalog_control.rb
   components:
-    disposable-delivery-source-rehearsal:
-      owner_repo: platform-engineering
-      scope: component
-      baseline_review:
-        path: docs/reviews/components/2026-11-22-disposable-delivery-source-rehearsal.md
-        reviewed_on: 2026-11-22
-        review_due_on: 2026-11-30
-        status: active
-        decision: approved
-      latest_change_review:
-        path: docs/reviews/components/2026-11-30-disposable-work-session-recovery.md
-        reviewed_on: 2026-11-30
-        status: current
-        decision: approved
-        review_areas:
-          - identity
-          - secrets
-          - delivery
-          - runtime
-        review_trigger_ids:
-          - disposable-delivery-source-owner-setup-and-exact-scope
-        owner_artifacts:
-          - repo: platform-engineering
-            path: products/governance-operations-console/scripts/platform_operation_provider.py
-          - repo: platform-engineering
-            path: products/governance-operations-console/scripts/console_private_checkout.py
     argo-cd:
       owner_repo: platform-engineering
       scope: component
