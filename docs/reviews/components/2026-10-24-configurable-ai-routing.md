@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
     operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-    platform-engineering: 3d44a3bc37fe4b45bb2efe9c95c14e3eee8f334d
+    platform-engineering: b317d375fae8e8348ddd6a8d7383ef691646ba70
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 0c8154e5b830131d5764912dda71034e0580ccc1
+  reviewed_platform_tree: 04d7a9766a390be91ec6ec20036e44f451654abf
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -3062,3 +3062,17 @@ It preserves the existing project runtime configuration and operator approvals.
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@0c8154e5b830131d5764912dda71034e0580ccc1`
+
+## Development workstation storage maintenance
+
+The [December 15 review](2026-12-15-development-storage.md) covers the following local composition.
+It preserves the existing project runtime configuration and operator approvals.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@ed0c25151f83fa5070fa7b89ccec45452739fe2a`
+- `operator-orchestration-service@93784da9fe9087e589b0498abfcd04dcecf2d950`
+- `platform-engineering@b317d375fae8e8348ddd6a8d7383ef691646ba70`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@04d7a9766a390be91ec6ec20036e44f451654abf`
