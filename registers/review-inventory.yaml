@@ -11,8 +11,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-14-local-startup-and-delivery-refresh.md
-        reviewed_on: 2026-12-14
+        path: docs/reviews/components/2026-12-15-console-login-sequencing.md
+        reviewed_on: 2026-12-15
         status: current
         decision: approved
         review_areas:
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-login-sequencing
           - local-startup-and-delivery-refresh
           - workflow-credential-verification
           - delivery-view-sync-reader-and-planning-contracts
