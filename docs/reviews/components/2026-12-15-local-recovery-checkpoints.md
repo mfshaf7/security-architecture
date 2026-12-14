@@ -8,8 +8,8 @@ production account or new application API is authorized.
 
 ## Scope Delta
 
-- `platform-engineering@62175135567f1c720f62ad25a88f9d6a2b43785e` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/411)
-- `platform-engineering-tree@cf3f9f0d8f683ce08149bd3b5608e379c514fa1a`
+- `platform-engineering@393308e66972a90351ceed0292ed241d4b76e0ba` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/412)
+- `platform-engineering-tree@a7d1d6ef2149578ff3020ce62480f108f20b31dd`
 
 ## Review Areas
 
@@ -43,6 +43,17 @@ The timer allows the normal hook two minutes after it first observes a
 ready change. A missed hook still leaves a scheduled recovery path. A
 disposable pair reproduced the repeated completion and retained both
 sides through rotation. The existing access and encryption scope is unchanged.
+
+## Recovery overview and folder layout
+
+The overview uses only local files. It shows selected journal fields and
+short snapshot identifiers for the drive holding the page. It does not
+load remote assets or expose secrets. Treat the page, history and error logs
+as private operator data. Both stores retain the existing identity checks.
+A report can be stale or unavailable after disconnection. Check the
+timestamp and confirm the store before recovery. The browser, migration
+and rollback checks cover the local layout. Machine replacement remains
+outside this decision.
 
 ## Decision
 
