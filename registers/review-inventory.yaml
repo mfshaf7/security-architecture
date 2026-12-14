@@ -11,8 +11,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-11-delivery-pi-board-composed.md
-        reviewed_on: 2026-12-11
+        path: docs/reviews/components/2026-12-14-delivery-views-reader-planning.md
+        reviewed_on: 2026-12-14
         status: current
         decision: approved
         review_areas:
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - delivery-view-sync-reader-and-planning-contracts
           - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
           - system-health-bounded-advisor-and-register-readback
@@ -357,8 +358,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-19-refinement-advisor-context.md
-        reviewed_on: 2026-11-19
+        path: docs/reviews/components/2026-12-14-delivery-views-reader-planning.md
+        reviewed_on: 2026-12-14
         status: current
         decision: approved
         review_areas:
@@ -368,6 +369,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - delivery-view-sync-reader-and-planning-contracts
           - refinement-advisor-planning-context-and-governed-field-values
           - refinement-selected-context-facts-and-complete-budget
           - refinement-related-draft-http-schema-parity
@@ -1406,8 +1408,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-28-console-delivery-status-inspection.md
-        reviewed_on: 2026-11-28
+        path: docs/reviews/components/2026-12-14-delivery-views-reader-planning.md
+        reviewed_on: 2026-12-14
         status: current
         decision: approved
         review_areas:
@@ -1416,6 +1418,7 @@ review_inventory:
           - delivery
           - runtime
         review_trigger_ids:
+          - delivery-view-sync-reader-and-planning-contracts
           - bounded-console-register-navigation-and-source-pages
           - connected-personal-and-organization-repository-routing
           - delivery-art-evidence-custody-boundary
