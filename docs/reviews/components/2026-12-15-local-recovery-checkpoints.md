@@ -8,8 +8,8 @@ production account or new application API is authorized.
 
 ## Scope Delta
 
-- `platform-engineering@59c6a2a3f68b7f3e71602d5ef1bfd4e42a9c978e` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/410)
-- `platform-engineering-tree@cce6f003f8042bf8be1a4eb1578a1f3ae8a0443d`
+- `platform-engineering@62175135567f1c720f62ad25a88f9d6a2b43785e` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/411)
+- `platform-engineering-tree@cf3f9f0d8f683ce08149bd3b5608e379c514fa1a`
 
 ## Review Areas
 
@@ -34,6 +34,15 @@ production account or new application API is authorized.
   The mirror rebuilt all saved worktrees and the isolated database rehearsal
   passed checksums. These checks do not prove bare-machine recovery.
 - AI. No model, data projection, or prompt permissions change.
+
+## Deployment checkpoint follow-up
+
+A repeated completion could displace the mirror rollback point. The latest
+verified snapshot from each side now has an independent retention slot.
+The timer allows the normal hook two minutes after it first observes a
+ready change. A missed hook still leaves a scheduled recovery path. A
+disposable pair reproduced the repeated completion and retained both
+sides through rotation. The existing access and encryption scope is unchanged.
 
 ## Decision
 
