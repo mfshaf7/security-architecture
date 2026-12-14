@@ -3,13 +3,13 @@
 ## Summary
 
 Operator-local backup and restore for the [Console composition](2026-10-24-configurable-ai-routing.md).
-The existing manual rollback images remain protected. No release promotion,
+The current manual application checkpoint remains protected. No release promotion,
 production account or new application API is authorized.
 
 ## Scope Delta
 
-- `platform-engineering@393308e66972a90351ceed0292ed241d4b76e0ba` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/412)
-- `platform-engineering-tree@a7d1d6ef2149578ff3020ce62480f108f20b31dd`
+- `platform-engineering@3d44a3bc37fe4b45bb2efe9c95c14e3eee8f334d` in [Platform review](https://github.com/mfshaf7/platform-engineering/pull/413)
+- `platform-engineering-tree@0c8154e5b830131d5764912dda71034e0580ccc1`
 
 ## Review Areas
 
@@ -54,6 +54,15 @@ A report can be stale or unavailable after disconnection. Check the
 timestamp and confirm the store before recovery. The browser, migration
 and rollback checks cover the local layout. Machine replacement remains
 outside this decision.
+
+## Optional historical storage
+
+The report selects the local recovery tools link when the historical
+folder is absent. No archive content, machine paths or credentials are
+added to the page. The timer has no new deletion authority. Operator
+retirement of historical data is a separate local decision. Verify the
+current stores and preserve recovery keys and essential evidence first.
+Current manual and automatic recovery points retain existing protection.
 
 ## Decision
 
