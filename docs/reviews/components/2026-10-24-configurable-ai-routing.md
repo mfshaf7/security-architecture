@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
     operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-    platform-engineering: 62175135567f1c720f62ad25a88f9d6a2b43785e
+    platform-engineering: 393308e66972a90351ceed0292ed241d4b76e0ba
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: cf3f9f0d8f683ce08149bd3b5608e379c514fa1a
+  reviewed_platform_tree: a7d1d6ef2149578ff3020ce62480f108f20b31dd
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -3057,8 +3057,8 @@ It preserves the existing project runtime configuration and operator approvals.
 - `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
 - `governance-operations-console@ed0c25151f83fa5070fa7b89ccec45452739fe2a`
 - `operator-orchestration-service@93784da9fe9087e589b0498abfcd04dcecf2d950`
-- `platform-engineering@62175135567f1c720f62ad25a88f9d6a2b43785e`
+- `platform-engineering@393308e66972a90351ceed0292ed241d4b76e0ba`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
-- `platform-engineering-tree@cf3f9f0d8f683ce08149bd3b5608e379c514fa1a`
+- `platform-engineering-tree@a7d1d6ef2149578ff3020ce62480f108f20b31dd`
