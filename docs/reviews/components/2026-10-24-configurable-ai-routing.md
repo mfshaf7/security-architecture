@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: 4b3c3779581d6719a1f408a57bbc589d25dde49a
     operator-orchestration-service: da6c4ae75bb1b7af106f4a036aeddc79192f7ef4
-    platform-engineering: c7e77f684b8c8e02c0caa78bdc9080794ba627d6
+    platform-engineering: 82298f1d0104c0264ae84c5105c45c5838c540b8
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 7010705ef0253d6ce12b4c89f841d51a93d17df8
+  reviewed_platform_tree: 03669118f6e71d8ccc767dfc588d76cc48ada2a0
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -2992,3 +2992,17 @@ It preserves the existing project runtime configuration and operator approvals.
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@7010705ef0253d6ce12b4c89f841d51a93d17df8`
+
+## Workflow credential verification
+
+The [December 14 review](2026-12-14-workflow-credential-verification.md) covers the following local composition.
+It preserves the existing project runtime configuration and operator approvals.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@4b3c3779581d6719a1f408a57bbc589d25dde49a`
+- `operator-orchestration-service@da6c4ae75bb1b7af106f4a036aeddc79192f7ef4`
+- `platform-engineering@82298f1d0104c0264ae84c5105c45c5838c540b8`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@03669118f6e71d8ccc767dfc588d76cc48ada2a0`
