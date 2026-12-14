@@ -4,7 +4,7 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
-    governance-operations-console: 4b3c3779581d6719a1f408a57bbc589d25dde49a
+    governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
     operator-orchestration-service: da6c4ae75bb1b7af106f4a036aeddc79192f7ef4
     platform-engineering: 82298f1d0104c0264ae84c5105c45c5838c540b8
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
@@ -3000,6 +3000,20 @@ It preserves the existing project runtime configuration and operator approvals.
 
 - `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
 - `governance-operations-console@4b3c3779581d6719a1f408a57bbc589d25dde49a`
+- `operator-orchestration-service@da6c4ae75bb1b7af106f4a036aeddc79192f7ef4`
+- `platform-engineering@82298f1d0104c0264ae84c5105c45c5838c540b8`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@03669118f6e71d8ccc767dfc588d76cc48ada2a0`
+
+## Primary Console attention and recent activity
+
+The [December 14 review](2026-12-14-primary-console-attention.md) covers these local revisions and keeps
+the existing approval and project runtime boundaries.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@ed0c25151f83fa5070fa7b89ccec45452739fe2a`
 - `operator-orchestration-service@da6c4ae75bb1b7af106f4a036aeddc79192f7ef4`
 - `platform-engineering@82298f1d0104c0264ae84c5105c45c5838c540b8`
 - `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
