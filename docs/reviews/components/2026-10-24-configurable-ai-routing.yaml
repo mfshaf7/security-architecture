@@ -13,12 +13,12 @@ reviewed_revisions:
   context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
   governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
   operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-  platform-engineering: b317d375fae8e8348ddd6a8d7383ef691646ba70
+  platform-engineering: decf824a04023d93a093c69c099314e7509ea189
   workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
   workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
   workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
 reviewed_trees:
-  platform-engineering: 04d7a9766a390be91ec6ec20036e44f451654abf
+  platform-engineering: 8f0f9b44d5abd41914e5c5b2b4baa5156ebbcf64
 durable_orchestration:
   manifest_path: docs/reviews/components/console-capabilities-1332/manifest.json
   manifest_digest: sha256:c786d34579937ab09eb12340b5ac2e4831783416bf111a66bd7ca9898465cc73

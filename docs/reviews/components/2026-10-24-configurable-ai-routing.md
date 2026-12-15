@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
     operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-    platform-engineering: b317d375fae8e8348ddd6a8d7383ef691646ba70
+    platform-engineering: decf824a04023d93a093c69c099314e7509ea189
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 04d7a9766a390be91ec6ec20036e44f451654abf
+  reviewed_platform_tree: 8f0f9b44d5abd41914e5c5b2b4baa5156ebbcf64
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -3076,3 +3076,18 @@ It preserves the existing project runtime configuration and operator approvals.
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@04d7a9766a390be91ec6ec20036e44f451654abf`
+
+## Console connections and workstation memory
+
+The [December 15 connection review](2026-12-15-console-connection-reuse.md) covers this exact local
+composition, including the suspended monitoring route repair. Project
+runtime configuration and per-request authorization remain unchanged.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@ed0c25151f83fa5070fa7b89ccec45452739fe2a`
+- `operator-orchestration-service@93784da9fe9087e589b0498abfcd04dcecf2d950`
+- `platform-engineering@decf824a04023d93a093c69c099314e7509ea189`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@8f0f9b44d5abd41914e5c5b2b4baa5156ebbcf64`

@@ -11,7 +11,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-15-console-login-sequencing.md
+        path: docs/reviews/components/2026-12-15-console-connection-reuse.md
         reviewed_on: 2026-12-15
         status: current
         decision: approved
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-connection-reuse-and-wsl-memory
           - console-login-sequencing
           - local-startup-and-delivery-refresh
           - workflow-credential-verification
