@@ -46,6 +46,16 @@ change_records:
   risks: []
   workstreams:
   - WS-006
+- repo: openclaw-host-bridge
+  path: docs/records/change-records/2026-12-15-windows-health-route.md
+  date: '2026-12-15'
+  short_title: 2026-12-15-windows-health-route
+  review_areas:
+  - runtime
+  findings: []
+  risks: []
+  workstreams:
+  - WS-006
 - repo: openclaw-runtime-distribution
   path: docs/records/change-records/2026-04-17-governed-telegram-overlay-lane.md
   date: '2026-04-17'
