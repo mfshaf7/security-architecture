@@ -4,13 +4,13 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
-    governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
-    operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-    platform-engineering: 0c93b79d0e059e924e74f14f737fde00d0a84559
-    workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
+    governance-operations-console: 96132c48b8d7f2a1d0ccca6f43bba4c2b2b9ea96
+    operator-orchestration-service: 9700e221ee8c1a046741c35e159ff7cc7683f3e2
+    platform-engineering: 8bded25baae2c82a5a6d86bc8e4fbd3a41713751
+    workspace-governance: 7b89adc05662cde23dc748a0f79729bbd03954ca
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 09486c268ac7a4f8a894f69237224360e8633329
+  reviewed_platform_tree: d6330792df11b68b1957302e06b275e742183cde
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -3122,3 +3122,21 @@ permission boundaries remain unchanged.
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@09486c268ac7a4f8a894f69237224360e8633329`
+
+## Completion and historical work sessions
+
+The [work session review](2026-12-15-work-session-cleanup-and-history.md)
+and [storage review](2026-12-15-development-storage.md) cover this local
+source set. Preserve explicit mutation targets, access checks, prior
+attempts and restored receipts. Only a verified deployment can trigger
+automatic retirement of superseded builds. Image and scratch removal
+require separate operator actions. Leave the storage timer disabled.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@96132c48b8d7f2a1d0ccca6f43bba4c2b2b9ea96`
+- `operator-orchestration-service@9700e221ee8c1a046741c35e159ff7cc7683f3e2`
+- `platform-engineering@8bded25baae2c82a5a6d86bc8e4fbd3a41713751`
+- `workspace-governance@7b89adc05662cde23dc748a0f79729bbd03954ca`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@d6330792df11b68b1957302e06b275e742183cde`

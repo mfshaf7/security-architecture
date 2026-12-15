@@ -466,8 +466,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-14-primary-console-attention.md
-        reviewed_on: 2026-12-14
+        path: docs/reviews/components/2026-12-15-work-session-cleanup-and-history.md
+        reviewed_on: 2026-12-16
         status: current
         decision: approved
         review_areas:
@@ -477,6 +477,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - work-session-cleanup-and-history
           - primary-console-attention-and-activity
           - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
@@ -565,6 +566,10 @@ review_inventory:
           - configurable-ai-native-model-management-composed-boundary
           - agent-console-focus-producer-request-reference-boundary
         owner_artifacts:
+          - repo: governance-operations-console
+            path: src/domain-workspaces/delivery/live-runtime/delivery-work-session-live-contract.ts
+          - repo: governance-operations-console
+            path: src/domain-workspaces/delivery/presentation/surfaces/execution-board/work-session/execution-work-session-modal.tsx
           - repo: governance-operations-console
             path: src/domain-workspaces/delivery/presentation/workflows/refinement/steps/metadata-draft/refinement-tree-review-dialog.tsx
           - repo: governance-operations-console
@@ -870,8 +875,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-14-local-startup-and-delivery-refresh.md
-        reviewed_on: 2026-12-14
+        path: docs/reviews/components/2026-12-15-work-session-cleanup-and-history.md
+        reviewed_on: 2026-12-16
         status: current
         decision: approved
         review_areas:
@@ -881,6 +886,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - work-session-cleanup-and-history
           - local-startup-and-delivery-refresh
           - delivery-pi-board-and-confirmed-carryover
           - model-operations-history-and-effective-route-readback
@@ -950,6 +956,16 @@ review_inventory:
           - ai-security-and-governance
           - openproject-delivery-adapter-and-api
         owner_artifacts:
+          - repo: operator-orchestration-service
+            path: docs/records/change-records/2026-12-15-work-session-cleanup-and-history.md
+          - repo: operator-orchestration-service
+            path: src/delivery-art/resource-retirement-attempt.js
+          - repo: operator-orchestration-service
+            path: src/delivery-art/work-session-resource-retirement-controller.js
+          - repo: operator-orchestration-service
+            path: src/delivery-art/source-retirement.js
+          - repo: operator-orchestration-service
+            path: src/delivery-art/work-session-store.js
           - repo: operator-orchestration-service
             path: src/project-runtime/management.js
           - repo: operator-orchestration-service
