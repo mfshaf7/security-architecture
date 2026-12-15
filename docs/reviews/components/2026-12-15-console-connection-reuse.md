@@ -15,7 +15,18 @@ needed contiguous buffers that the WSL kernel intermittently lacked.
   Preserve the existing port assignments, paused workloads and original
   internal Services. Keep interactive qualification separate.
 
+- `platform-engineering@d6f917df6e0b64ac6fd1f253cc61fe6c45f8b6ba` from [Platform #417](https://github.com/mfshaf7/platform-engineering/pull/417)
+  supersedes the earlier revision for the kernel file reader.
+- `platform-engineering-tree@889baa1dbf85f7a50304230a96656692b1746cef`
+
 ## Review Areas
+
+- The first installed service exited before either write. A shell read
+  returned one byte on these kernel files. The corrected service uses a
+  fixed absolute executable and the same two paths to read full values.
+  The original reader failed the read-only regression on this workstation.
+  The new reader passed it and preserved both nonzero test settings.
+  The service conditions, sandbox, network and zero-only policy remain intact.
 
 - Identity and secrets. The unchanged standalone build serves loopback
   only. Longer idle reuse grants no authority. The caller must still pass
