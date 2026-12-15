@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: ed0c25151f83fa5070fa7b89ccec45452739fe2a
     operator-orchestration-service: 93784da9fe9087e589b0498abfcd04dcecf2d950
-    platform-engineering: d6f917df6e0b64ac6fd1f253cc61fe6c45f8b6ba
+    platform-engineering: 0c93b79d0e059e924e74f14f737fde00d0a84559
     workspace-governance: c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 889baa1dbf85f7a50304230a96656692b1746cef
+  reviewed_platform_tree: 09486c268ac7a4f8a894f69237224360e8633329
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
@@ -3106,3 +3106,19 @@ Console behavior and host permissions are unchanged.
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@889baa1dbf85f7a50304230a96656692b1746cef`
+
+## Consolidated recovery volume export
+
+The [local recovery review](2026-12-15-local-recovery-checkpoints.md) covers the single-call volume
+export in [Platform #418](https://github.com/mfshaf7/platform-engineering/pull/418). The local backup process keeps
+its existing access, recipients and retention. The Console and model
+permission boundaries remain unchanged.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@ed0c25151f83fa5070fa7b89ccec45452739fe2a`
+- `operator-orchestration-service@93784da9fe9087e589b0498abfcd04dcecf2d950`
+- `platform-engineering@0c93b79d0e059e924e74f14f737fde00d0a84559`
+- `workspace-governance@c2cc5f3ef0bd7962f8a99ac89e130a1f193935f5`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@09486c268ac7a4f8a894f69237224360e8633329`

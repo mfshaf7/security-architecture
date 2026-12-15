@@ -64,6 +64,27 @@ retirement of historical data is a separate local decision. Verify the
 current stores and preserve recovery keys and essential evidence first.
 Current manual and automatic recovery points retain existing protection.
 
+## Consolidated volume export
+
+- `platform-engineering@0c93b79d0e059e924e74f14f737fde00d0a84559` from [Platform #418](https://github.com/mfshaf7/platform-engineering/pull/418)
+- `platform-engineering-tree@09486c268ac7a4f8a894f69237224360e8633329`
+
+This revision supersedes the earlier checkpoint implementation for the
+local installation. All bound roots must match the enrollment before the
+existing elevated tar command runs. It receives only the validated root
+names under the local volume directory. No shell, new principal, stored
+credential or additional directory is authorized. The operator processes
+the compressed stream in private temporary storage without extracting
+archive paths. That storage holds sensitive data until cleanup.
+
+Enrollment failures, unexpected roots, links, incomplete transfers and
+invalid archives block publication. The previous verified pair remains
+available. Local tests compared the old and new archive contents and
+restored each volume independently. A read-only export verified nine
+volumes with one WSL launch. Encryption, independent restore checks and
+retention still apply. Verify both installed stores after adoption.
+A volume capture can fail as a unit and needs enough private scratch space.
+
 ## Decision
 
 Approved for the exact reviewed local source above. Keep rollback points and
