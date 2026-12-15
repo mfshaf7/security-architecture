@@ -4,10 +4,10 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
-    governance-operations-console: 96132c48b8d7f2a1d0ccca6f43bba4c2b2b9ea96
-    operator-orchestration-service: 9700e221ee8c1a046741c35e159ff7cc7683f3e2
+    governance-operations-console: 254b9975f6983753b7ccedbc79d1c2e4b3e730bf
+    operator-orchestration-service: 424d6e173a75533f9b59247a82cdca024b16c503
     platform-engineering: 8bded25baae2c82a5a6d86bc8e4fbd3a41713751
-    workspace-governance: 7b89adc05662cde23dc748a0f79729bbd03954ca
+    workspace-governance: 41042ae1eb8d08cf1f143a45127763adc8e496a0
     workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
   reviewed_platform_tree: d6330792df11b68b1957302e06b275e742183cde
@@ -3137,6 +3137,22 @@ require separate operator actions. Leave the storage timer disabled.
 - `operator-orchestration-service@9700e221ee8c1a046741c35e159ff7cc7683f3e2`
 - `platform-engineering@8bded25baae2c82a5a6d86bc8e4fbd3a41713751`
 - `workspace-governance@7b89adc05662cde23dc748a0f79729bbd03954ca`
+- `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@d6330792df11b68b1957302e06b275e742183cde`
+
+## Archived development reviews
+
+The [closed review assessment](2026-12-16-archived-development-reviews.md)
+covers the revised dev-integration readout and troubleshooting guidance.
+The existing caller, mutation, readiness and artifact checks remain in
+force. Unsupported development detail conveys no approval or verification.
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@254b9975f6983753b7ccedbc79d1c2e4b3e730bf`
+- `operator-orchestration-service@424d6e173a75533f9b59247a82cdca024b16c503`
+- `platform-engineering@8bded25baae2c82a5a6d86bc8e4fbd3a41713751`
+- `workspace-governance@41042ae1eb8d08cf1f143a45127763adc8e496a0`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@d6330792df11b68b1957302e06b275e742183cde`

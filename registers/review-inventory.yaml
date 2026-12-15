@@ -466,7 +466,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-15-work-session-cleanup-and-history.md
+        path: docs/reviews/components/2026-12-16-archived-development-reviews.md
         reviewed_on: 2026-12-16
         status: current
         decision: approved
@@ -477,6 +477,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - archived-development-reviews
           - work-session-cleanup-and-history
           - primary-console-attention-and-activity
           - delivery-pi-board-and-confirmed-carryover
@@ -879,7 +880,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-15-work-session-cleanup-and-history.md
+        path: docs/reviews/components/2026-12-16-archived-development-reviews.md
         reviewed_on: 2026-12-16
         status: current
         decision: approved
@@ -890,6 +891,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - archived-development-reviews
           - work-session-cleanup-and-history
           - local-startup-and-delivery-refresh
           - delivery-pi-board-and-confirmed-carryover
