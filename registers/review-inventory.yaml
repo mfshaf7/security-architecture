@@ -197,8 +197,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-27-console-delivery-recovery-batch.md
-        reviewed_on: 2026-11-27
+        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
+        reviewed_on: 2026-12-18
         status: current
         decision: approved
         review_areas:
@@ -208,6 +208,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-registers-and-history
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - bounded-console-register-navigation-and-source-pages
           - connected-personal-and-organization-repository-routing
@@ -280,8 +281,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-27-console-delivery-recovery-batch.md
-        reviewed_on: 2026-11-27
+        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
+        reviewed_on: 2026-12-18
         status: current
         decision: approved
         review_areas:
@@ -291,6 +292,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-registers-and-history
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - bounded-console-register-navigation-and-source-pages
           - connected-personal-and-organization-repository-routing
@@ -466,8 +468,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-16-archived-development-reviews.md
-        reviewed_on: 2026-12-16
+        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
+        reviewed_on: 2026-12-18
         status: current
         decision: approved
         review_areas:
@@ -477,6 +479,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-registers-and-history
           - archived-development-reviews
           - work-session-cleanup-and-history
           - primary-console-attention-and-activity
@@ -880,8 +883,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-16-archived-development-reviews.md
-        reviewed_on: 2026-12-16
+        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
+        reviewed_on: 2026-12-18
         status: current
         decision: approved
         review_areas:
@@ -891,6 +894,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-registers-and-history
           - archived-development-reviews
           - work-session-cleanup-and-history
           - local-startup-and-delivery-refresh

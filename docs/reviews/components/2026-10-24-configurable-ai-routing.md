@@ -4,11 +4,11 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
-    governance-operations-console: 254b9975f6983753b7ccedbc79d1c2e4b3e730bf
-    operator-orchestration-service: 424d6e173a75533f9b59247a82cdca024b16c503
+    governance-operations-console: c73903b7c334c63bf7316c2e04edac316ec605cd
+    operator-orchestration-service: eb71bcb168b1fa3964d5ca65decfd37086d91857
     platform-engineering: 8bded25baae2c82a5a6d86bc8e4fbd3a41713751
-    workspace-governance: 41042ae1eb8d08cf1f143a45127763adc8e496a0
-    workspace-governance-control-fabric: 6f3033bad9cfa41de200f640320a1536c052414f
+    workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
+    workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
   reviewed_platform_tree: d6330792df11b68b1957302e06b275e742183cde
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
@@ -3154,5 +3154,22 @@ force. Unsupported development detail conveys no approval or verification.
 - `platform-engineering@8bded25baae2c82a5a6d86bc8e4fbd3a41713751`
 - `workspace-governance@41042ae1eb8d08cf1f143a45127763adc8e496a0`
 - `workspace-governance-control-fabric@6f3033bad9cfa41de200f640320a1536c052414f`
+- `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
+- `platform-engineering-tree@d6330792df11b68b1957302e06b275e742183cde`
+
+## Console registers and history
+
+The [register and activity assessment](2026-12-18-console-registers-and-history.md)
+covers the authenticated read changes, reversible history indexes, and
+paired dev-integration rollout. The approved worker image for this
+revision is `ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:307f916b1487087339b49f0ceb5353e6a2baa400d86ae4b0d19c60b9c9b045d1` from
+[build 50185354075](https://github.com/mfshaf7/workspace-governance-control-fabric/actions/runs/50185354075).
+
+- `context-governance-gateway@78e26251a826d5dd65090946ae52afa60173260d`
+- `governance-operations-console@c73903b7c334c63bf7316c2e04edac316ec605cd`
+- `operator-orchestration-service@eb71bcb168b1fa3964d5ca65decfd37086d91857`
+- `platform-engineering@8bded25baae2c82a5a6d86bc8e4fbd3a41713751`
+- `workspace-governance@6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51`
+- `workspace-governance-control-fabric@85bb66aaeeb3b33c4de957f1d0119b045789f50b`
 - `workspace-prototype-studio@c002269b8d8c8acaf03af2a7a56af711ad244557`
 - `platform-engineering-tree@d6330792df11b68b1957302e06b275e742183cde`
