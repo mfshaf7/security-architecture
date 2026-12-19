@@ -6,15 +6,27 @@ project_runtime_activation:
     context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
     governance-operations-console: c73903b7c334c63bf7316c2e04edac316ec605cd
     operator-orchestration-service: eb71bcb168b1fa3964d5ca65decfd37086d91857
-    platform-engineering: 8bded25baae2c82a5a6d86bc8e4fbd3a41713751
+    platform-engineering: ff0614eee35811cc1e6e2ff3ae0f30cb3bfffa50
     workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
     workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: d6330792df11b68b1957302e06b275e742183cde
+  reviewed_platform_tree: f43729cc32c17b0fcf28ef5ebd2f7c3825f624da
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
 # Configurable AI routing security review
+
+## Scheduled credential renewal and health checks, 19 December 2026
+
+The [scheduled renewal review](2026-12-19-console-scheduled-renewal.md) accepts the [Platform change](https://github.com/mfshaf7/platform-engineering/pull/420)
+for the same local installation. Scheduled jobs use a private copy of the
+approved code and check the committed Security decision against the active
+release. Editing a checkout cannot approve a new release or revoke the one
+already running. A new activation still checks all reviewed sources.
+The project configuration, data permissions and other six revisions are unchanged.
+
+- `platform-engineering@ff0614eee35811cc1e6e2ff3ae0f30cb3bfffa50`
+- `platform-engineering-tree@f43729cc32c17b0fcf28ef5ebd2f7c3825f624da`
 
 ## First local project runtime source acceptance
 

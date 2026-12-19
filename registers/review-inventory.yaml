@@ -11,8 +11,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-15-console-connection-reuse.md
-        reviewed_on: 2026-12-15
+        path: docs/reviews/components/2026-12-19-console-scheduled-renewal.md
+        reviewed_on: 2026-12-19
         status: current
         decision: approved
         review_areas:
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - console-scheduled-renewal
           - console-connection-reuse-and-wsl-memory
           - console-login-sequencing
           - local-startup-and-delivery-refresh
