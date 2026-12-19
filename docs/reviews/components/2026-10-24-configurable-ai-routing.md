@@ -3,18 +3,31 @@ project_runtime_activation:
   status: accepted
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
-    context-governance-gateway: 78e26251a826d5dd65090946ae52afa60173260d
-    governance-operations-console: c73903b7c334c63bf7316c2e04edac316ec605cd
-    operator-orchestration-service: eb71bcb168b1fa3964d5ca65decfd37086d91857
-    platform-engineering: ff0614eee35811cc1e6e2ff3ae0f30cb3bfffa50
+    context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
+    governance-operations-console: 670e7d3fd29ea8b38cb6703d890f27b738e08a45
+    operator-orchestration-service: 1c9b720dc06d83336c34d56cc2514abfa03dbe4c
+    platform-engineering: 31838a021b077e8d3c4bfb4d4e91bcf645748717
     workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
     workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: f43729cc32c17b0fcf28ef5ebd2f7c3825f624da
+  reviewed_platform_tree: f130c9089b45247c8c3b22d8793b3f4cbfdbed53
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 ---
 
 # Configurable AI routing security review
+
+## Validation changes, 19 December 2026
+
+The [test maintenance review](2026-12-19-console-test-maintenance.md) accepts these four versions for
+the existing local installation. Only validation files, documentation and
+test commands changed. The other three versions and project settings remain
+unchanged.
+
+- [Review platform-engineering #421](https://github.com/mfshaf7/platform-engineering/pull/421) for `platform-engineering@31838a021b077e8d3c4bfb4d4e91bcf645748717`
+- [Review context-governance-gateway #38](https://github.com/mfshaf7/context-governance-gateway/pull/38) for `context-governance-gateway@a0045010bdf43ee9b50124b11099fd2b8e41b57f`
+- [Review operator-orchestration-service #464](https://github.com/mfshaf7/operator-orchestration-service/pull/464) for `operator-orchestration-service@1c9b720dc06d83336c34d56cc2514abfa03dbe4c`
+- [Review governance-operations-console #226](https://github.com/mfshaf7/governance-operations-console/pull/226) for `governance-operations-console@670e7d3fd29ea8b38cb6703d890f27b738e08a45`
+- `platform-engineering-tree@f130c9089b45247c8c3b22d8793b3f4cbfdbed53`
 
 ## Scheduled credential renewal and health checks, 19 December 2026
 
