@@ -4,8 +4,8 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: 6e530f99188f74f250a54cfbb96dbbd96cea6a5f
-    operator-orchestration-service: dd6a710fa4624071ac9c736288413ec133d06786
+    governance-operations-console: e41312b12d4727786a8d77c6c76cdafef1b8d802
+    operator-orchestration-service: 3c2a580869b9523b54ec576bb3c641c3c236cd3c
     platform-engineering: 31838a021b077e8d3c4bfb4d4e91bcf645748717
     workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
     workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
@@ -15,6 +15,15 @@ project_runtime_activation:
 ---
 
 # Configurable AI routing security review
+
+## Proposal register opening and search, 20 December 2026
+
+The [register review](2026-12-20-proposal-register-opening.md) covers the two revisions below for the existing
+local installation. The other five sources, Platform tree, credentials policy
+and project permissions remain unchanged.
+
+- [Review operator-orchestration-service #466](https://github.com/mfshaf7/operator-orchestration-service/pull/466) for `operator-orchestration-service@3c2a580869b9523b54ec576bb3c641c3c236cd3c`
+- [Review governance-operations-console #228](https://github.com/mfshaf7/governance-operations-console/pull/228) for `governance-operations-console@e41312b12d4727786a8d77c6c76cdafef1b8d802`
 
 ## Proposal reads and recovery, 20 December 2026
 
