@@ -4,7 +4,7 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: e41312b12d4727786a8d77c6c76cdafef1b8d802
+    governance-operations-console: b4b1b4da7c5e8ad843e8588404491a389fa5ee90
     operator-orchestration-service: 3c2a580869b9523b54ec576bb3c641c3c236cd3c
     platform-engineering: 31838a021b077e8d3c4bfb4d4e91bcf645748717
     workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
@@ -15,6 +15,14 @@ project_runtime_activation:
 ---
 
 # Configurable AI routing security review
+
+## Proposal walkthrough evidence, 20 December 2026
+
+The [documentation review](2026-12-20-proposal-verification.md) covers the published walkthrough results.
+Only the Console revision advances. The other six sources, Platform tree,
+credentials policy and project permissions remain unchanged.
+
+- [Review governance-operations-console #229](https://github.com/mfshaf7/governance-operations-console/pull/229) for `governance-operations-console@b4b1b4da7c5e8ad843e8588404491a389fa5ee90`
 
 ## Proposal register opening and search, 20 December 2026
 
