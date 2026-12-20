@@ -469,7 +469,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-20-proposal-reads-and-recovery.md
+        path: docs/reviews/components/2026-12-20-proposal-register-opening.md
         reviewed_on: 2026-12-20
         status: current
         decision: approved
@@ -884,7 +884,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-20-proposal-reads-and-recovery.md
+        path: docs/reviews/components/2026-12-20-proposal-register-opening.md
         reviewed_on: 2026-12-20
         status: current
         decision: approved
