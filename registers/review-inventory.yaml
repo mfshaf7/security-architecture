@@ -469,8 +469,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-19-console-test-maintenance.md
-        reviewed_on: 2026-12-19
+        path: docs/reviews/components/2026-12-20-proposal-reads-and-recovery.md
+        reviewed_on: 2026-12-20
         status: current
         decision: approved
         review_areas:
@@ -884,8 +884,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
-        reviewed_on: 2026-12-18
+        path: docs/reviews/components/2026-12-20-proposal-reads-and-recovery.md
+        reviewed_on: 2026-12-20
         status: current
         decision: approved
         review_areas:
