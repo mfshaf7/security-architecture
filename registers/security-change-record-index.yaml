@@ -5428,6 +5428,18 @@ change_records:
   workstreams:
   - WS-007
 - repo: platform-engineering
+  path: docs/records/change-records/2026-12-21-console-integrity-connection.md
+  date: 2026-12-21.
+  short_title: Console startup across a disrupted WSL connection
+  review_areas:
+  - runtime
+  - delivery
+  findings: []
+  risks: []
+  workstreams:
+  - WS-003
+  - WS-005
+- repo: platform-engineering
   path: docs/records/change-records/2026-12-21-repository-lifecycle.md
   date: '2026-12-21'
   short_title: 2026-12-21-repository-lifecycle
