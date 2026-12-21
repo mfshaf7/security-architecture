@@ -11,15 +11,15 @@ architecture:
 review_ref: docs/reviews/components/2026-10-24-configurable-ai-routing.md
 reviewed_revisions:
   context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-  governance-operations-console: b4b1b4da7c5e8ad843e8588404491a389fa5ee90
-  operator-orchestration-service: 3c2a580869b9523b54ec576bb3c641c3c236cd3c
-  platform-engineering: 31838a021b077e8d3c4bfb4d4e91bcf645748717
-  workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
-  workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
+  governance-operations-console: e84312621f37b8fff1cccf620bead1b614fb0cbc
+  operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
+  platform-engineering: a070ce8dff78af250864ce7d2cc8208ca17f5eb6
+  workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
+  workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
   workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
 reviewed_trees:
-  platform-engineering: f130c9089b45247c8c3b22d8793b3f4cbfdbed53
+  platform-engineering: 1c08683105c64ba6ca0712c6fe7716e310f6fde4
 durable_orchestration:
   manifest_path: docs/reviews/components/console-capabilities-1332/manifest.json
   manifest_digest: sha256:c786d34579937ab09eb12340b5ac2e4831783416bf111a66bd7ca9898465cc73
-  wgcf_worker_image: ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:307f916b1487087339b49f0ceb5353e6a2baa400d86ae4b0d19c60b9c9b045d1
+  wgcf_worker_image: ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:7358735af79cd0d4ae0da717072d2d61654a03ea36ce5ab5c820571130df9cfc
