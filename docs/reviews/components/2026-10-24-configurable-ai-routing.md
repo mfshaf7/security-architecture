@@ -4,7 +4,7 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
-    governance-operations-console: 3c57f4dece8480632ccbc6e99107b13707adf24f
+    governance-operations-console: a32f2834305213616dad41c7e54d733412f8bbbe
     operator-orchestration-service: 2c93ead00e2ef604e2ed34910d102cdd7400228f
     platform-engineering: 5592aef90fafb9f1042214e99f3fe21b814f1b2b
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
@@ -16,7 +16,7 @@ repository_lifecycle_activation:
   status: accepted
   reviewed_revisions:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
-    governance-operations-console: 3c57f4dece8480632ccbc6e99107b13707adf24f
+    governance-operations-console: a32f2834305213616dad41c7e54d733412f8bbbe
     operator-orchestration-service: 2c93ead00e2ef604e2ed34910d102cdd7400228f
     platform-engineering: 5592aef90fafb9f1042214e99f3fe21b814f1b2b
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
@@ -27,6 +27,14 @@ repository_lifecycle_activation:
 ---
 
 # Configurable AI routing security review
+
+## Model Operations verification, 22 December 2026
+
+[Console #234](https://github.com/mfshaf7/governance-operations-console/pull/234) records the installed checks and remaining
+limits for `governance-operations-console@3c57f4dece8480632ccbc6e99107b13707adf24f`. The only change is the walkthrough inventory.
+The resulting revision is `governance-operations-console@a32f2834305213616dad41c7e54d733412f8bbbe`. The executable sources, permissions,
+reviewed Platform tree, worker image and operating restrictions are unchanged.
+The [component review](2026-12-22-model-operations.md) still applies.
 
 ## Model Operations, 22 December 2026
 
