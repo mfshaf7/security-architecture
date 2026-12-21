@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
     governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
     operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: f29c404b40897b62b9987e4cf796b517462a3a15
+    platform-engineering: d35cd8a3f971d0e5cb497f62d070946256b9502f
     workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
     workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 6e081099d09444b26a74e3d3e8be8b1b7b4f7c05
+  reviewed_platform_tree: 5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
@@ -18,15 +18,25 @@ repository_lifecycle_activation:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
     governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
     operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: f29c404b40897b62b9987e4cf796b517462a3a15
+    platform-engineering: d35cd8a3f971d0e5cb497f62d070946256b9502f
     workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
     workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 6e081099d09444b26a74e3d3e8be8b1b7b4f7c05
+  reviewed_platform_tree: 5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Confirm the WSL connection before image verification, 21 December 2026
+
+The [connection review](2026-12-21-console-integrity-connection.md) covers explicit permission before image
+inspection and final confirmation. The admitted repositories, actions,
+worker image and six other reviewed sources remain unchanged.
+
+- [Review platform-engineering #424](https://github.com/mfshaf7/platform-engineering/pull/424) for `platform-engineering@d35cd8a3f971d0e5cb497f62d070946256b9502f`
+
+The reviewed Platform tree is `platform-engineering-tree@5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a`.
 
 ## Repository history at first startup, 21 December 2026
 
