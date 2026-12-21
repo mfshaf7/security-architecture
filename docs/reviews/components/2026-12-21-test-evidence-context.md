@@ -22,6 +22,18 @@ repositories are listed for test traceability only.
 
 Reviewed Platform tree `platform-engineering-tree@4ca805778077f450ebba9ebab176441207582db6`.
 
+## Governance worker verification, 21 December 2026
+
+[Build 50803556694](https://github.com/mfshaf7/workspace-governance-control-fabric/actions/runs/50803556694) published
+`ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:fe716010685be1b492ef430e3a68d888a48c2a694e7da0a60248756bcd1faccf` from
+`workspace-governance-control-fabric@f31645402cc7394693d146f40326c2d6ae5493f7`.
+The initial review advanced the source but retained the previous worker
+image. The running worker reported the older revision and readiness failed.
+The corrected decision changes only the image digest. Verify the release
+metadata against the reviewed commit before switching, then require the
+running worker to report that revision and the expected queue and identity.
+Keep the existing activation evidence, access restrictions and findings.
+
 ## Scope Delta
 
 The Context Governance Gateway applies its existing detection policy to
