@@ -4,29 +4,40 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: e84312621f37b8fff1cccf620bead1b614fb0cbc
+    governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
     operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: a070ce8dff78af250864ce7d2cc8208ca17f5eb6
+    platform-engineering: f29c404b40897b62b9987e4cf796b517462a3a15
     workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
     workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 1c08683105c64ba6ca0712c6fe7716e310f6fde4
+  reviewed_platform_tree: 6e081099d09444b26a74e3d3e8be8b1b7b4f7c05
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
   reviewed_revisions:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: e84312621f37b8fff1cccf620bead1b614fb0cbc
+    governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
     operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: a070ce8dff78af250864ce7d2cc8208ca17f5eb6
+    platform-engineering: f29c404b40897b62b9987e4cf796b517462a3a15
     workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
     workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 1c08683105c64ba6ca0712c6fe7716e310f6fde4
+  reviewed_platform_tree: 6e081099d09444b26a74e3d3e8be8b1b7b4f7c05
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Repository history at first startup, 21 December 2026
+
+The [follow-up review](2026-12-21-repository-control-verification.md) covers first startup and the Console
+walkthrough record. The selected repository, allowed actions, worker
+image and other five source revisions remain unchanged.
+
+- [Review governance-operations-console #231](https://github.com/mfshaf7/governance-operations-console/pull/231) for `governance-operations-console@f86c5dfb6a9a10bd3d097cd00a82757da8857fee`
+- [Review platform-engineering #423](https://github.com/mfshaf7/platform-engineering/pull/423) for `platform-engineering@f29c404b40897b62b9987e4cf796b517462a3a15`
+
+The reviewed tree is `platform-engineering-tree@6e081099d09444b26a74e3d3e8be8b1b7b4f7c05`.
 
 ## Repository Control and Proposal waiting feedback, 21 December 2026
 
