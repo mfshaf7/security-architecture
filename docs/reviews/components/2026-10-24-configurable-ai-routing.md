@@ -4,17 +4,46 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: b4b1b4da7c5e8ad843e8588404491a389fa5ee90
-    operator-orchestration-service: 3c2a580869b9523b54ec576bb3c641c3c236cd3c
-    platform-engineering: 31838a021b077e8d3c4bfb4d4e91bcf645748717
-    workspace-governance: 6a63fa80bf0498d21ad1cfd2e5bca10cf851ac51
-    workspace-governance-control-fabric: 85bb66aaeeb3b33c4de957f1d0119b045789f50b
+    governance-operations-console: e84312621f37b8fff1cccf620bead1b614fb0cbc
+    operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
+    platform-engineering: a070ce8dff78af250864ce7d2cc8208ca17f5eb6
+    workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
+    workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
     workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: f130c9089b45247c8c3b22d8793b3f4cbfdbed53
+  reviewed_platform_tree: 1c08683105c64ba6ca0712c6fe7716e310f6fde4
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
+repository_lifecycle_activation:
+  status: accepted
+  reviewed_revisions:
+    context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
+    governance-operations-console: e84312621f37b8fff1cccf620bead1b614fb0cbc
+    operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
+    platform-engineering: a070ce8dff78af250864ce7d2cc8208ca17f5eb6
+    workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
+    workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
+    workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
+  reviewed_platform_tree: 1c08683105c64ba6ca0712c6fe7716e310f6fde4
+  review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Repository Control and Proposal waiting feedback, 21 December 2026
+
+The [release review](2026-12-21-repository-control-release.md) applies the [archive and restore conditions](2026-12-21-repository-lifecycle.md)
+to the local installation and the following revisions. Project configuration
+and model access stay unchanged. Archive access is limited to the designated
+disposable repository.
+
+- [Review workspace-governance #334](https://github.com/mfshaf7/workspace-governance/pull/334) for `workspace-governance@2fc365da3cd8249a88dc014a75cfb3358e4a5b19`
+- [Review workspace-governance-control-fabric #130](https://github.com/mfshaf7/workspace-governance-control-fabric/pull/130) for `workspace-governance-control-fabric@6c5226a540f34643ed9d4523f99d2a44952b8a93`
+- [Review operator-orchestration-service #467](https://github.com/mfshaf7/operator-orchestration-service/pull/467) for `operator-orchestration-service@5d083705f1a5300fe9e4ae756ee36a2efd977b6b`
+- [Review governance-operations-console #230](https://github.com/mfshaf7/governance-operations-console/pull/230) for `governance-operations-console@e84312621f37b8fff1cccf620bead1b614fb0cbc`
+- [Review platform-engineering #422](https://github.com/mfshaf7/platform-engineering/pull/422) for `platform-engineering@a070ce8dff78af250864ce7d2cc8208ca17f5eb6`
+
+The reviewed tree is `platform-engineering-tree@1c08683105c64ba6ca0712c6fe7716e310f6fde4`. The control fabric worker is
+`ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:7358735af79cd0d4ae0da717072d2d61654a03ea36ce5ab5c820571130df9cfc`. Image origins were checked against
+[workspace-governance-control-fabric build 50763210692](https://github.com/mfshaf7/workspace-governance-control-fabric/actions/runs/50763210692) and [operator-orchestration-service build 50763307756](https://github.com/mfshaf7/operator-orchestration-service/actions/runs/50763307756).
 
 ## Proposal walkthrough evidence, 20 December 2026
 

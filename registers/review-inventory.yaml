@@ -11,7 +11,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-21-repository-lifecycle.md
+        path: docs/reviews/components/2026-12-21-repository-control-release.md
         reviewed_on: 2026-12-21
         status: current
         decision: approved-with-findings
@@ -22,6 +22,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repository-control-composed-release
           - repository-lifecycle-controlled-activation
           - console-scheduled-renewal
           - console-connection-reuse-and-wsl-memory
@@ -199,10 +200,10 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-18-console-registers-and-history.md
-        reviewed_on: 2026-12-18
+        path: docs/reviews/components/2026-12-21-repository-control-release.md
+        reviewed_on: 2026-12-21
         status: current
-        decision: approved
+        decision: approved-with-findings
         review_areas:
           - identity
           - secrets
@@ -210,6 +211,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repository-control-composed-release
           - console-registers-and-history
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
           - bounded-console-register-navigation-and-source-pages
@@ -283,7 +285,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-21-repository-lifecycle.md
+        path: docs/reviews/components/2026-12-21-repository-control-release.md
         reviewed_on: 2026-12-21
         status: current
         decision: approved-with-findings
@@ -294,6 +296,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repository-control-composed-release
           - repository-lifecycle-controlled-activation
           - console-registers-and-history
           - console-delivery-command-plan-custody-session-renewal-and-source-section-review
@@ -471,7 +474,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-21-repository-lifecycle.md
+        path: docs/reviews/components/2026-12-21-repository-control-release.md
         reviewed_on: 2026-12-21
         status: current
         decision: approved-with-findings
@@ -482,6 +485,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repository-control-composed-release
           - repository-lifecycle-controlled-activation
           - console-registers-and-history
           - archived-development-reviews
@@ -887,7 +891,7 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-21-repository-lifecycle.md
+        path: docs/reviews/components/2026-12-21-repository-control-release.md
         reviewed_on: 2026-12-21
         status: current
         decision: approved-with-findings
@@ -898,6 +902,7 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - repository-control-composed-release
           - repository-lifecycle-controlled-activation
           - console-registers-and-history
           - archived-development-reviews
