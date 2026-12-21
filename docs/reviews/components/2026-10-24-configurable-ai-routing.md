@@ -41,7 +41,7 @@ disposable repository.
 - [Review governance-operations-console #230](https://github.com/mfshaf7/governance-operations-console/pull/230) for `governance-operations-console@e84312621f37b8fff1cccf620bead1b614fb0cbc`
 - [Review platform-engineering #422](https://github.com/mfshaf7/platform-engineering/pull/422) for `platform-engineering@a070ce8dff78af250864ce7d2cc8208ca17f5eb6`
 
-The Platform tree is `1c08683105c64ba6ca0712c6fe7716e310f6fde4`. The control fabric worker is
+The reviewed tree is `platform-engineering-tree@1c08683105c64ba6ca0712c6fe7716e310f6fde4`. The control fabric worker is
 `ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:7358735af79cd0d4ae0da717072d2d61654a03ea36ce5ab5c820571130df9cfc`. Image origins were checked against
 [workspace-governance-control-fabric build 50763210692](https://github.com/mfshaf7/workspace-governance-control-fabric/actions/runs/50763210692) and [operator-orchestration-service build 50763307756](https://github.com/mfshaf7/operator-orchestration-service/actions/runs/50763307756).
 
