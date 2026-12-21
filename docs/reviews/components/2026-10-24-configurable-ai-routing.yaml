@@ -22,4 +22,4 @@ reviewed_trees:
 durable_orchestration:
   manifest_path: docs/reviews/components/console-capabilities-1332/manifest.json
   manifest_digest: sha256:c786d34579937ab09eb12340b5ac2e4831783416bf111a66bd7ca9898465cc73
-  wgcf_worker_image: ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:7358735af79cd0d4ae0da717072d2d61654a03ea36ce5ab5c820571130df9cfc
+  wgcf_worker_image: ghcr.io/mfshaf7/workspace-governance-control-fabric-worker@sha256:fe716010685be1b492ef430e3a68d888a48c2a694e7da0a60248756bcd1faccf
