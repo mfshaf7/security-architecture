@@ -11,14 +11,14 @@ architecture:
 review_ref: docs/reviews/components/2026-10-24-configurable-ai-routing.md
 reviewed_revisions:
   context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
-  governance-operations-console: 336a2fc9eddfd002bbd6288cd0c21c9dc2f508a5
-  operator-orchestration-service: ed8eb26e98d7de712cbfae99aac800207f7c6958
-  platform-engineering: f4eda1ae7043d16cb6c11b646361c37e47fd89e1
+  governance-operations-console: 3c57f4dece8480632ccbc6e99107b13707adf24f
+  operator-orchestration-service: 2c93ead00e2ef604e2ed34910d102cdd7400228f
+  platform-engineering: 5592aef90fafb9f1042214e99f3fe21b814f1b2b
   workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
   workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
   workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
 reviewed_trees:
-  platform-engineering: 4ca805778077f450ebba9ebab176441207582db6
+  platform-engineering: 383ea0c3492593a0ddb3108599d7c9803cfb9a46
 durable_orchestration:
   manifest_path: docs/reviews/components/console-capabilities-1332/manifest.json
   manifest_digest: sha256:c786d34579937ab09eb12340b5ac2e4831783416bf111a66bd7ca9898465cc73
