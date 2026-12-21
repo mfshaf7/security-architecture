@@ -3,30 +3,48 @@ project_runtime_activation:
   status: accepted
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
-    context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
-    operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: d35cd8a3f971d0e5cb497f62d070946256b9502f
-    workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
-    workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
-    workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a
+    context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
+    governance-operations-console: 336a2fc9eddfd002bbd6288cd0c21c9dc2f508a5
+    operator-orchestration-service: ed8eb26e98d7de712cbfae99aac800207f7c6958
+    platform-engineering: f4eda1ae7043d16cb6c11b646361c37e47fd89e1
+    workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
+    workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
+    workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
+  reviewed_platform_tree: 4ca805778077f450ebba9ebab176441207582db6
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
   reviewed_revisions:
-    context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-    governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
-    operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-    platform-engineering: d35cd8a3f971d0e5cb497f62d070946256b9502f
-    workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
-    workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
-    workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
-  reviewed_platform_tree: 5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a
+    context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
+    governance-operations-console: 336a2fc9eddfd002bbd6288cd0c21c9dc2f508a5
+    operator-orchestration-service: ed8eb26e98d7de712cbfae99aac800207f7c6958
+    platform-engineering: f4eda1ae7043d16cb6c11b646361c37e47fd89e1
+    workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
+    workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
+    workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
+  reviewed_platform_tree: 4ca805778077f450ebba9ebab176441207582db6
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Sensitive context and test evidence, 21 December 2026
+
+The [context and validation review](2026-12-21-test-evidence-context.md) covers masking at capture,
+stored result checks and verification of the seven reviewed source revisions.
+The additional Telegram and to-do checks confer no runtime admission.
+
+- [Review context-governance-gateway #39](https://github.com/mfshaf7/context-governance-gateway/pull/39) for `context-governance-gateway@50adc787e3945796b2973805f423e07124f0b3f4`
+- [Review workspace-governance #335](https://github.com/mfshaf7/workspace-governance/pull/335) for `workspace-governance@97bf6d17f95fa59fbe65494173517cb5573422c1`
+- [Review platform-engineering #425](https://github.com/mfshaf7/platform-engineering/pull/425) for `platform-engineering@f4eda1ae7043d16cb6c11b646361c37e47fd89e1`
+- [Review workspace-governance-control-fabric #131](https://github.com/mfshaf7/workspace-governance-control-fabric/pull/131) for `workspace-governance-control-fabric@f31645402cc7394693d146f40326c2d6ae5493f7`
+- [Review operator-orchestration-service #468](https://github.com/mfshaf7/operator-orchestration-service/pull/468) for `operator-orchestration-service@ed8eb26e98d7de712cbfae99aac800207f7c6958`
+- [Review governance-operations-console #232](https://github.com/mfshaf7/governance-operations-console/pull/232) for `governance-operations-console@336a2fc9eddfd002bbd6288cd0c21c9dc2f508a5`
+- [Review workspace-prototype-studio #49](https://github.com/mfshaf7/workspace-prototype-studio/pull/49) for `workspace-prototype-studio@3d6d9ce76a8240355ed60139df91da2be0c6862b`
+- [Review console-todo-1275 #9](https://github.com/mfshaf7-workspace/console-todo-1275/pull/9) for `console-todo-1275@eccf5d36fcde0c3f9411773665c5397459ed5661`
+- [Review openclaw-telegram-enhanced #24](https://github.com/mfshaf7/openclaw-telegram-enhanced/pull/24) for `openclaw-telegram-enhanced@e46e9e3ea331a460e28b24e759f1a8ea740fa46d`
+
+The reviewed Platform tree is `platform-engineering-tree@4ca805778077f450ebba9ebab176441207582db6`.
 
 ## Confirm the WSL connection before image verification, 21 December 2026
 

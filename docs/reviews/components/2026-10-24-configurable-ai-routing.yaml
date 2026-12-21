@@ -10,15 +10,15 @@ architecture:
   digest: sha256:7715729bdb3420a790ff816d204c4c9c96a94745265444c517b2d02cb3e316b6
 review_ref: docs/reviews/components/2026-10-24-configurable-ai-routing.md
 reviewed_revisions:
-  context-governance-gateway: a0045010bdf43ee9b50124b11099fd2b8e41b57f
-  governance-operations-console: f86c5dfb6a9a10bd3d097cd00a82757da8857fee
-  operator-orchestration-service: 5d083705f1a5300fe9e4ae756ee36a2efd977b6b
-  platform-engineering: d35cd8a3f971d0e5cb497f62d070946256b9502f
-  workspace-governance: 2fc365da3cd8249a88dc014a75cfb3358e4a5b19
-  workspace-governance-control-fabric: 6c5226a540f34643ed9d4523f99d2a44952b8a93
-  workspace-prototype-studio: c002269b8d8c8acaf03af2a7a56af711ad244557
+  context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
+  governance-operations-console: 336a2fc9eddfd002bbd6288cd0c21c9dc2f508a5
+  operator-orchestration-service: ed8eb26e98d7de712cbfae99aac800207f7c6958
+  platform-engineering: f4eda1ae7043d16cb6c11b646361c37e47fd89e1
+  workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
+  workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
+  workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
 reviewed_trees:
-  platform-engineering: 5f1ffe25beb73c49e5f238e0349b2a09e82a7a2a
+  platform-engineering: 4ca805778077f450ebba9ebab176441207582db6
 durable_orchestration:
   manifest_path: docs/reviews/components/console-capabilities-1332/manifest.json
   manifest_digest: sha256:c786d34579937ab09eb12340b5ac2e4831783416bf111a66bd7ca9898465cc73

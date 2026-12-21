@@ -11,7 +11,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-21-console-integrity-connection.md
+        path: docs/reviews/components/2026-12-21-test-evidence-context.md
         reviewed_on: 2026-12-21
         status: current
         decision: approved-with-findings
@@ -370,10 +370,10 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-14-delivery-views-reader-planning.md
-        reviewed_on: 2026-12-14
+        path: docs/reviews/components/2026-12-21-test-evidence-context.md
+        reviewed_on: 2026-12-21
         status: current
-        decision: approved
+        decision: approved-with-findings
         review_areas:
           - identity
           - secrets
@@ -381,6 +381,8 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - context-admission-and-artifact-custody
+          - service-mode-runtime-and-downstream-adapters
           - delivery-view-sync-reader-and-planning-contracts
           - refinement-advisor-planning-context-and-governed-field-values
           - refinement-selected-context-facts-and-complete-budget
@@ -1450,10 +1452,10 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-14-delivery-views-reader-planning.md
-        reviewed_on: 2026-12-14
+        path: docs/reviews/components/2026-12-21-test-evidence-context.md
+        reviewed_on: 2026-12-21
         status: current
-        decision: approved
+        decision: approved-with-findings
         review_areas:
           - identity
           - secrets
@@ -1702,10 +1704,10 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-11-18-advisor-tool-qualification.md
-        reviewed_on: 2026-11-18
+        path: docs/reviews/components/2026-12-21-test-evidence-context.md
+        reviewed_on: 2026-12-21
         status: current
-        decision: approved
+        decision: approved-with-findings
         review_areas:
           - identity
           - secrets
@@ -1713,6 +1715,8 @@ review_inventory:
           - runtime
           - ai
         review_trigger_ids:
+          - context-admission-and-artifact-custody
+          - service-mode-runtime-and-downstream-adapters
           - advisor-native-tool-contract-and-original-response-delivery
           - complete-composition-dedicated-work-design-caller-denial
           - prototype-real-subject-context-binding

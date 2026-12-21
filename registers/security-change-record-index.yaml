@@ -4486,6 +4486,17 @@ change_records:
   workstreams:
   - WS-007
 - repo: operator-orchestration-service
+  path: docs/records/change-records/2026-12-19-test-relevance.md
+  date: '2026-12-19'
+  short_title: Verify image contents and isolate Studio test projects
+  review_areas:
+  - delivery
+  - runtime
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
+- repo: operator-orchestration-service
   path: docs/records/change-records/2026-12-20-proposal-search-selector.md
   date: '2026-12-20'
   short_title: 2026-12-20-proposal-search-selector
