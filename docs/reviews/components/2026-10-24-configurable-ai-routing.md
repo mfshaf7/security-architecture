@@ -4,29 +4,41 @@ project_runtime_activation:
   gate_id: gate:1384-publication-checkpoint
   reviewed_revisions:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
-    governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
-    operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 4cdb312833a00f3e161c86c59919d6822d085783
+    governance-operations-console: a06a81d27fc74292648d9e17349959cd7153c2e9
+    operator-orchestration-service: 239577b4d902e5dde1c7b2a434e1f4fdb1d94534
+    platform-engineering: 74d0d2cd4e84fbdd6f973fc1659a9c787361b8c2
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: de516821fcd6484ccdaaf87847b475c53aaa06be
+  reviewed_platform_tree: 0d1f4ccb857bcdae9391d213e929109fa3ce3c68
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
   reviewed_revisions:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
-    governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
-    operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 4cdb312833a00f3e161c86c59919d6822d085783
+    governance-operations-console: a06a81d27fc74292648d9e17349959cd7153c2e9
+    operator-orchestration-service: 239577b4d902e5dde1c7b2a434e1f4fdb1d94534
+    platform-engineering: 74d0d2cd4e84fbdd6f973fc1659a9c787361b8c2
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: de516821fcd6484ccdaaf87847b475c53aaa06be
+  reviewed_platform_tree: 0d1f4ccb857bcdae9391d213e929109fa3ce3c68
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Registered model routing, 22 December 2026
+
+The [routing review](2026-12-22-registered-model-routing.md) separates managed task assignments from
+standalone checks. An unassigned managed task cannot contact a provider.
+The existing permission, registration and rollback controls remain in force.
+
+- [Review platform-engineering #435](https://github.com/mfshaf7/platform-engineering/pull/435) for `platform-engineering@74d0d2cd4e84fbdd6f973fc1659a9c787361b8c2`
+- [Review operator-orchestration-service #471](https://github.com/mfshaf7/operator-orchestration-service/pull/471) for `operator-orchestration-service@239577b4d902e5dde1c7b2a434e1f4fdb1d94534`
+- [Review governance-operations-console #236](https://github.com/mfshaf7/governance-operations-console/pull/236) for `governance-operations-console@a06a81d27fc74292648d9e17349959cd7153c2e9`
+
+The reviewed Platform tree is `platform-engineering-tree@0d1f4ccb857bcdae9391d213e929109fa3ce3c68`.
 
 ## Local Linux recovery, 22 December 2026
 
