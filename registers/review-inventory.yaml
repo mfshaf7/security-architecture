@@ -11,16 +11,15 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-22-model-operations.md
+        path: docs/reviews/components/2026-12-15-local-recovery-checkpoints.md
         reviewed_on: 2026-12-22
         status: current
-        decision: approved-with-findings
+        decision: approved
         review_areas:
           - identity
           - secrets
           - delivery
           - runtime
-          - ai
         review_trigger_ids:
           - repository-control-composed-release
           - repository-lifecycle-controlled-activation
@@ -92,6 +91,10 @@ review_inventory:
           - ai-security-and-governance
           - openproject-runtime-and-automation-boundary
         owner_artifacts:
+          - repo: platform-engineering
+            path: scripts/platform_checkpoint.py
+          - repo: platform-engineering
+            path: docs/runbooks/automatic-checkpoints.md
           - repo: platform-engineering
             path: products/governance-operations-console/scripts/console_workflow_credentials.py
           - repo: platform-engineering
