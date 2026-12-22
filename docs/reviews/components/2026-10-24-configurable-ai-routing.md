@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
     governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
     operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 99c26569f16ff5969767c74d60f6dc61f188ef25
+    platform-engineering: 4cdb312833a00f3e161c86c59919d6822d085783
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: bf5a1162598686d27fd029b89d6ac7a54454b1c5
+  reviewed_platform_tree: de516821fcd6484ccdaaf87847b475c53aaa06be
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
@@ -18,15 +18,25 @@ repository_lifecycle_activation:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
     governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
     operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 99c26569f16ff5969767c74d60f6dc61f188ef25
+    platform-engineering: 4cdb312833a00f3e161c86c59919d6822d085783
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: bf5a1162598686d27fd029b89d6ac7a54454b1c5
+  reviewed_platform_tree: de516821fcd6484ccdaaf87847b475c53aaa06be
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Local Linux recovery, 22 December 2026
+
+The [local recovery review](2026-12-22-native-recovery.md) covers the authorized Linux socket,
+restricted actions, export of enrolled volumes and recovery evidence.
+Provider and project permissions remain unchanged.
+
+- [Review platform-engineering #434](https://github.com/mfshaf7/platform-engineering/pull/434) for `platform-engineering@4cdb312833a00f3e161c86c59919d6822d085783`
+
+The reviewed Platform tree is `platform-engineering-tree@de516821fcd6484ccdaaf87847b475c53aaa06be`.
 
 ## Scheduled integrity verification, 22 December 2026
 
