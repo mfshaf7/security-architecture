@@ -85,9 +85,38 @@ volumes with one WSL launch. Encryption, independent restore checks and
 retention still apply. Verify both installed stores after adoption.
 A volume capture can fail as a unit and needs enough private scratch space.
 
+## Reviewed Docker disconnect
+
+- `platform-engineering@ef32edf4ebe724d5bae8ba4d2d6fcb39312451a7` in [Platform #431](https://github.com/mfshaf7/platform-engineering/pull/431)
+- `platform-engineering-tree@065aa3a1d89b26a63ab3ef1028c4d791042ce428`
+
+The existing local operator can review the kernel evidence and confirm
+that specific recovery. The scheduler cannot make this decision. The
+private receipt covers one boot, the exact timestamped fault list and
+the recovered devices. A disappearing workspace volume, unrelated
+failure or uncertain disk identity still requires investigation.
+The operator must independently confirm that the workspace uses a
+separate volume and inspect both stores before resuming.
+
+Each backup check requires the same filesystem after journal replay,
+the read-only Docker tools image and zero recorded ext4 errors while
+the fault remains visible. Unrelated faults, missing evidence and
+changes to the reviewed incident stop capture. Storage cleanup cannot
+use the decision. The review adds no elevated caller, credential,
+recipient or data source. The earlier controls for encrypted stores,
+independent restores, verification and retention still apply.
+
+Local tests exercised the original refusal, changed evidence, an
+additional fault, a new boot and the independent cleanup check. Both
+previous copies of working files and operational data restored before
+adoption. Verify fresh snapshots on each store and the next scheduled
+run after installation. Withdrawing the local receipt restores the
+original stop on historical disk faults. No Console release is approved
+by this checkpoint decision.
+
 ## Decision
 
-Approved for the exact reviewed local source above. Keep rollback points and
+Approved for the reviewed local checkpoint runner at the latest revision above. Keep rollback points and
 monitor backup age and credential expiry. Disable the scheduler and roll back
 the Platform and Security source pair together if required. Preserve the
 recovery material. No unattended production rollout is covered.
