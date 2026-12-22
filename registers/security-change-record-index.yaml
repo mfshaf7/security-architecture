@@ -5477,6 +5477,18 @@ change_records:
   workstreams:
   - WS-003
   - WS-005
+- repo: platform-engineering
+  path: docs/records/change-records/2026-12-22-scheduled-integrity-ownership.md
+  date: 2026-12-22.
+  short_title: Scheduled Console integrity verification
+  review_areas:
+  - runtime
+  - delivery
+  findings: []
+  risks: []
+  workstreams:
+  - WS-003
+  - WS-005
 - repo: workspace-governance-control-fabric
   path: docs/records/change-records/2026-10-03-delivery-art-architecture-v5-activation.md
   date: '2026-10-03'
