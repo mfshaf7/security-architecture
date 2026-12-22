@@ -6,11 +6,11 @@ project_runtime_activation:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
     governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
     operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 5e33dd0e3a7e38663dbab2a84bfaec725b5f90b0
+    platform-engineering: 99c26569f16ff5969767c74d60f6dc61f188ef25
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: 486f0a19cccf1cff709e0b32a89ccb8521b1ecf7
+  reviewed_platform_tree: bf5a1162598686d27fd029b89d6ac7a54454b1c5
   configuration_digest: sha256:4e771415964ce9603ed3c8e26b62ae8a3b094509e6917c8649582767bf388cdd
 repository_lifecycle_activation:
   status: accepted
@@ -18,15 +18,25 @@ repository_lifecycle_activation:
     context-governance-gateway: 50adc787e3945796b2973805f423e07124f0b3f4
     governance-operations-console: 00afa656e83ac0dbf36a852ff5b0c5fefd0bdd2a
     operator-orchestration-service: e23d032abae686c683f030d02b171a85a42bcae2
-    platform-engineering: 5e33dd0e3a7e38663dbab2a84bfaec725b5f90b0
+    platform-engineering: 99c26569f16ff5969767c74d60f6dc61f188ef25
     workspace-governance: 97bf6d17f95fa59fbe65494173517cb5573422c1
     workspace-governance-control-fabric: f31645402cc7394693d146f40326c2d6ae5493f7
     workspace-prototype-studio: 3d6d9ce76a8240355ed60139df91da2be0c6862b
-  reviewed_platform_tree: 486f0a19cccf1cff709e0b32a89ccb8521b1ecf7
+  reviewed_platform_tree: bf5a1162598686d27fd029b89d6ac7a54454b1c5
   review_ref: docs/reviews/components/2026-12-21-repository-lifecycle.md
 ---
 
 # Configurable AI routing security review
+
+## Scheduled integrity verification, 22 December 2026
+
+The [follow-up review](2026-12-22-scheduled-integrity-ownership.md) covers the unprivileged ownership check
+when service isolation hides root. The helper, policy and activation scope
+stay unchanged.
+
+- [Review platform-engineering #433](https://github.com/mfshaf7/platform-engineering/pull/433) for `platform-engineering@99c26569f16ff5969767c74d60f6dc61f188ef25`
+
+The reviewed Platform tree is `platform-engineering-tree@bf5a1162598686d27fd029b89d6ac7a54454b1c5`.
 
 ## Model policy recovery, 22 December 2026
 

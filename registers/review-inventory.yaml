@@ -11,7 +11,7 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-22-model-policy-recovery.md
+        path: docs/reviews/components/2026-12-22-scheduled-integrity-ownership.md
         reviewed_on: 2026-12-22
         status: current
         decision: approved-with-findings
