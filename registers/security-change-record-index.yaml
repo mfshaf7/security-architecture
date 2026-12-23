@@ -4546,6 +4546,19 @@ change_records:
   risks: []
   workstreams:
   - WS-007
+- repo: operator-orchestration-service
+  path: docs/records/change-records/2026-12-23-delivery-intake-review.md
+  date: '2026-12-23'
+  short_title: 2026-12-23-delivery-intake-review
+  review_areas:
+  - identity
+  - secrets
+  - delivery
+  - runtime
+  findings: []
+  risks: []
+  workstreams:
+  - WS-007
 - repo: platform-engineering
   path: docs/records/change-records/2026-04-17-stage-bridge-audit-path-drift.md
   date: '2026-04-17'
@@ -5507,6 +5520,18 @@ change_records:
   path: docs/records/change-records/2026-12-22-scheduled-integrity-ownership.md
   date: 2026-12-22.
   short_title: Scheduled Console integrity verification
+  review_areas:
+  - runtime
+  - delivery
+  findings: []
+  risks: []
+  workstreams:
+  - WS-003
+  - WS-005
+- repo: platform-engineering
+  path: docs/records/change-records/2026-12-23-delivery-intake-review.md
+  date: 2026-12-23.
+  short_title: 2026-12-23-delivery-intake-review
   review_areas:
   - runtime
   - delivery

@@ -11,8 +11,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-22-registered-model-routing.md
-        reviewed_on: 2026-12-22
+        path: docs/reviews/components/2026-12-23-delivery-intake-review.md
+        reviewed_on: 2026-12-23
         status: current
         decision: approved-with-findings
         review_areas:
@@ -480,8 +480,8 @@ review_inventory:
         status: active
         decision: approved-with-findings
       latest_change_review:
-        path: docs/reviews/components/2026-12-22-registered-model-routing.md
-        reviewed_on: 2026-12-22
+        path: docs/reviews/components/2026-12-23-delivery-intake-review.md
+        reviewed_on: 2026-12-23
         status: current
         decision: approved-with-findings
         review_areas:
@@ -897,8 +897,8 @@ review_inventory:
         status: active
         decision: approved
       latest_change_review:
-        path: docs/reviews/components/2026-12-22-registered-model-routing.md
-        reviewed_on: 2026-12-22
+        path: docs/reviews/components/2026-12-23-delivery-intake-review.md
+        reviewed_on: 2026-12-23
         status: current
         decision: approved-with-findings
         review_areas:
